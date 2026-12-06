@@ -390,6 +390,8 @@ class Game:
         if isinstance(text, list):
             text = random.Random(self.g["moves"]).choice(text)
         text = text.format(**values)
+        if re.match(r"[a-h][1-8](?![0-9])", text):  # a square stays small: "d4 is taken"
+            return text
         return text[:1].upper() + text[1:] if capital else text
 
     def _norm(self, utterance):
