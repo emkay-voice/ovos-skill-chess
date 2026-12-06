@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pip_spec": "ovos-skill-chess",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Schach",
+  "description": "Schach gegen Emkay per Stimme. Sag einen Zug als von und nach - \"e2 nach e4\" - oder die Figur und das Feld: \"Springer nach f3\", \"kurze Rochade\". Leicht, normal oder schwer, Weiß oder Schwarz. Spiel auf dem Bildschirm oder auf deinem eigenen Brett - zieh Emkays Figuren, wie es sagt. Sag \"spiele Schach\".",
+  "examples": [
+    "spiele Schach",
+    "e2 nach e4",
+    "Springer nach f3",
+    "kurze Rochade",
+    "was war dein Zug",
+    "gib mir einen Tipp",
+    "zurück",
+    "spiele Schach als Schwarz",
+    "zeig die Regeln"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png"
+}

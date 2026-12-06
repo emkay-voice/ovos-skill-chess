@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pip_spec": "ovos-skill-chess",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Échecs",
+  "description": "Les échecs contre Emkay, à la voix. Dis un coup comme de et à - \"e2 en e4\" - ou la pièce et la case : \"cavalier en f3\", \"petit roque\". Facile, normal ou difficile, blancs ou noirs. Joue à l'écran ou sur ton propre échiquier - déplace les pièces d'Emkay comme il le dit. Dis \"joue aux échecs\".",
+  "examples": [
+    "joue aux échecs",
+    "e2 en e4",
+    "cavalier en f3",
+    "petit roque",
+    "quel était ton coup",
+    "donne-moi un indice",
+    "annule",
+    "joue aux échecs avec les noirs",
+    "montre les règles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png"
+}

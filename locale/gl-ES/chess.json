@@ -1,0 +1,244 @@
+{
+ "lang": "gl",
+ "title": "Xadrez",
+ "names": [
+  "xadrez",
+  "o xadrez",
+  "unha partida de xadrez"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para nenos"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "colours": {
+  "white": [
+   "coas brancas",
+   "con brancas",
+   "brancas"
+  ],
+  "black": [
+   "coas negras",
+   "con negras",
+   "negras"
+  ]
+ },
+ "help": [
+  "axuda",
+  "como se xoga",
+  "que teño que dicir",
+  "que teño que facer"
+ ],
+ "status_q": [
+  "cantas pezas",
+  "marcador",
+  "como vou",
+  "estado"
+ ],
+ "repeat": [
+  "repite",
+  "dio outra vez",
+  "que fixeches",
+  "cal foi a túa xogada",
+  "a túa xogada"
+ ],
+ "hint": [
+  "unha pista",
+  "dáme unha pista",
+  "axúdame",
+  "que movo",
+  "suxire unha xogada",
+  "pista"
+ ],
+ "undo": [
+  "desfacer",
+  "atrás",
+  "retira a xogada"
+ ],
+ "resign": [
+  "ríndome",
+  "abandono",
+  "renderse"
+ ],
+ "quit": [
+  "deixa de xogar",
+  "sae do xogo",
+  "quero parar",
+  "pausa o xogo",
+  "para o xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "desde o principio",
+  "xogo novo"
+ ],
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Ti xogas coas brancas e comezas - ou coas negras, se o pides. Di unha xogada como de e a - e2 a e4 - ou a peza e onde vai: cabalo a f3.",
+  "Cada peza móvese ao seu xeito: o rei unha casa en calquera dirección, a raíña tan lonxe como queira en calquera liña, a torre en recto, o alfil en diagonal, o cabalo en L, o peón unha casa adiante (dúas desde a casa inicial), e come en diagonal.",
+  "Enroque: di enroque curto ou enroque longo. O rei vai dúas casas cara á torre, e a torre salta por riba - non estando en xaque, nin pasando por unha casa atacada.",
+  "Ao paso: un peón que avanza dúas casas pode ser comido coma se avanzase unha. Un peón na última fila convértese en raíña - ou di que peza.",
+  "Xaque quere dicir que o rei está atacado: hai que salvalo de contado. O xaque mate gaña. Afogado, tres veces a mesma posición, cincuenta xogadas sen comer nin mover un peón, ou poucas pezas de máis para dar mate: táboas.",
+  "Nun taboleiro de verdade: move as pezas de Emkay como diga. Di desfacer para retirar unha xogada, ou pide unha pista."
+ ],
+ "castle": [
+  "enroque",
+  "enrocar"
+ ],
+ "castle_short": [
+  "enroque curto",
+  "enroca curto"
+ ],
+ "castle_long": [
+  "enroque longo",
+  "enroca longo"
+ ],
+ "pieces": {
+  "k": [
+   "rei"
+  ],
+  "q": [
+   "raíña",
+   "raina",
+   "dama"
+  ],
+  "r": [
+   "torre"
+  ],
+  "b": [
+   "alfil"
+  ],
+  "n": [
+   "cabalo"
+  ],
+  "p": [
+   "peón",
+   "peon"
+  ]
+ },
+ "piece_name": {
+  "k": "o rei",
+  "q": "a raíña",
+  "r": "a torre",
+  "b": "o alfil",
+  "n": "o cabalo",
+  "p": "o peón"
+ },
+ "promo_name": {
+  "q": "unha raíña",
+  "r": "unha torre",
+  "b": "un alfil",
+  "n": "un cabalo"
+ },
+ "castle_side": {
+  "short": "curto",
+  "long": "longo"
+ },
+ "spoken": [],
+ "say": {
+  "intro": "Benvido ao xadrez!",
+  "welcome_back": "Benvido de novo ao xadrez.",
+  "bye": "A partida está gardada. Di xoga ao xadrez para continuar.",
+  "list": "{items} e {last}",
+  "none": "ningunha",
+  "intro_white": "Ti xogas coas brancas e comezas; eu coas negras. Di unha xogada como de e a - e2 a e4 - ou a peza e onde vai: cabalo a f3. Xogas nun taboleiro de verdade? Entón move as miñas pezas como eu diga.",
+  "intro_black": "Ti xogas coas negras; eu coas brancas e comezo. Di unha xogada como de e a - e7 a e5 - ou a peza e onde vai: cabalo a f6. Xogas nun taboleiro de verdade? Entón move as miñas pezas como eu diga.",
+  "your_turn": "A túa xogada.",
+  "your_turn_check": "A túa xogada - estás en xaque.",
+  "you_move": "Moves {piece} de {frm} a {to}.",
+  "you_move_take": "Moves {piece} de {frm} a {to} e comes {taken}.",
+  "i_move": "Movo {piece} de {frm} a {to}.",
+  "i_move_take": "Movo {piece} de {frm} a {to} e como {taken}.",
+  "you_castle": "Fas o enroque {side}.",
+  "i_castle": "Fago o enroque {side}: o rei de {kfrm} a {kto}, e a torre de {rfrm} a {rto}.",
+  "en_passant": "Ao paso - quita o peón de {sq}.",
+  "promoted": "O peón convértese en {piece}.",
+  "check": "Xaque!",
+  "mate_you_win": "Xaque mate - gañas ti! Ben xogado! Di xogo novo para outra.",
+  "mate_i_win": "Xaque mate - gaño eu. Boa partida! Di xogo novo para outra.",
+  "stalemate": "Afogado - son táboas.",
+  "draw_fifty": "Cincuenta xogadas sen comer nin mover un peón - son táboas.",
+  "draw_repeat": "A mesma posición por terceira vez - son táboas.",
+  "draw_material": "Ningún dos dous pode xa dar mate - son táboas.",
+  "resigned": "Ríndeste - gaño eu. Boa partida! Di xogo novo para outra.",
+  "status": "Ti tes {you} pezas, eu teño {me}.",
+  "say_move": "Di unha xogada como de e a, por exemplo e2 a e4, ou a peza e a casa: cabalo a f3.",
+  "no_piece": "Non tes ningunha peza en {sq}.",
+  "illegal": "{piece} de {frm} non pode ir a {to}.",
+  "illegal_check": "Esa non - o teu rei quedaría en xaque.",
+  "which": "Cal: {options}?",
+  "from_sq": "{piece} de {sq}",
+  "where_to": "{piece} de {frm} pode ir a {squares}. Onde?",
+  "cannot_go": "{piece} de {frm} non pode mover.",
+  "none_to": "Ningunha das túas pezas pode ir a {to}.",
+  "piece_cannot": "{piece} non pode ir a {to}.",
+  "which_castle": "Enroque curto ou longo?",
+  "cannot_castle": "Agora non podes enrocar.",
+  "hint_move": "Proba {piece} de {frm} a {to}.",
+  "undone": "Retirei a túa última xogada e a miña.",
+  "nothing_to_undo": "Non hai nada que desfacer.",
+  "help": "Di unha xogada como de e a - e2 a e4 - ou a peza e a casa: cabalo a f3, enroque curto. Di desfacer para retirar unha xogada, pide unha pista, pregunta cal foi a miña xogada ou cantas pezas temos, ou di ríndome.",
+  "list_or": "{items} ou {last}"
+ },
+ "panel": {
+  "you": "Ti",
+  "emkay": "Emkay",
+  "your_turn": "A túa xogada",
+  "check": "Xaque!",
+  "won": "Gañaches!",
+  "lost": "Emkay gañou",
+  "draw": "Táboas"
+ },
+ "store": {
+  "name": "Xadrez",
+  "description": "Xadrez contra Emkay coa voz. Di unha xogada como de e a - \"e2 a e4\" - ou a peza e a casa: \"cabalo a f3\", \"enroque curto\". Fácil, normal ou difícil, brancas ou negras. Xoga na pantalla ou no teu taboleiro - move as pezas de Emkay como diga. Di \"xoga ao xadrez\".",
+  "examples": [
+   "xoga ao xadrez",
+   "e2 a e4",
+   "cabalo a f3",
+   "enroque curto",
+   "cal foi a túa xogada",
+   "dáme unha pista",
+   "desfacer",
+   "xoga ao xadrez coas negras",
+   "amosa as regras"
+  ]
+ },
+ "cp": {
+  "title": "Xadrez",
+  "game": "A partida",
+  "none": "Non hai partida gardada – di xoga para comezar unha.",
+  "playing": "A partida está en curso.",
+  "play": "Xogar no dispositivo",
+  "started": "Comeza no dispositivo.",
+  "reset": "Comezar de novo",
+  "was_reset": "A partida gardada borrouse.",
+  "confirm_reset": "Borrar a partida gardada?",
+  "stop": "Parar a partida",
+  "settings": "Axustes",
+  "pictures": "Amosar imaxes",
+  "layout": "Orientación da pantalla",
+  "layout_auto": "Segundo a pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "pieces": "Pezas (ti – Emkay)",
+  "colour": "Xogas con"
+ },
+ "cp_colour": {
+  "label": "Xogas con",
+  "white": "Brancas",
+  "black": "Negras"
+ }
+}

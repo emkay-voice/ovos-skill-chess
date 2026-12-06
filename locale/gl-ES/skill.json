@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pip_spec": "ovos-skill-chess",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Xadrez",
+  "description": "Xadrez contra Emkay coa voz. Di unha xogada como de e a - \"e2 a e4\" - ou a peza e a casa: \"cabalo a f3\", \"enroque curto\". Fácil, normal ou difícil, brancas ou negras. Xoga na pantalla ou no teu taboleiro - move as pezas de Emkay como diga. Di \"xoga ao xadrez\".",
+  "examples": [
+    "xoga ao xadrez",
+    "e2 a e4",
+    "cabalo a f3",
+    "enroque curto",
+    "cal foi a túa xogada",
+    "dáme unha pista",
+    "desfacer",
+    "xoga ao xadrez coas negras",
+    "amosa as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png"
+}

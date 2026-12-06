@@ -1,0 +1,245 @@
+{
+ "lang": "nl",
+ "title": "Schaken",
+ "names": [
+  "schaken",
+  "schaak",
+  "een partij schaak",
+  "het schaakspel"
+ ],
+ "levels": {
+  "easy": [
+   "makkelijk",
+   "makkelijke",
+   "voor kinderen"
+  ],
+  "hard": [
+   "moeilijk",
+   "moeilijke"
+  ]
+ },
+ "colours": {
+  "white": [
+   "als wit",
+   "met wit",
+   "wit"
+  ],
+  "black": [
+   "als zwart",
+   "met zwart",
+   "zwart"
+  ]
+ },
+ "help": [
+  "help",
+  "hoe speel je",
+  "wat moet ik zeggen",
+  "wat moet ik doen"
+ ],
+ "status_q": [
+  "hoeveel stukken",
+  "stand",
+  "hoe sta ik ervoor",
+  "status"
+ ],
+ "repeat": [
+  "herhaal",
+  "zeg dat nog eens",
+  "wat deed je",
+  "wat was je zet",
+  "jouw zet"
+ ],
+ "hint": [
+  "een tip",
+  "geef me een tip",
+  "help me",
+  "wat moet ik zetten",
+  "stel een zet voor",
+  "tip"
+ ],
+ "undo": [
+  "terug",
+  "neem dat terug",
+  "zet terugnemen",
+  "ongedaan maken"
+ ],
+ "resign": [
+  "ik geef op",
+  "opgeven"
+ ],
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "spel stoppen"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "van voren af aan",
+  "nieuw spel"
+ ],
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_heading": "Regels",
+ "rules_page": [
+  "Jij speelt wit en begint - of zwart, als je dat vraagt. Zeg een zet als van en naar - e2 naar e4 - of het stuk en waarheen: paard naar f3.",
+  "Elk stuk gaat op zijn manier: de koning één veld in elke richting, de dame zo ver ze wil in elke lijn, de toren recht, de loper schuin, het paard in een L, de pion één veld vooruit (twee vanaf zijn eerste veld), en hij slaat schuin.",
+  "Rokade: zeg korte rokade of lange rokade. De koning gaat twee velden naar de toren, en de toren springt over hem heen - niet als je schaak staat, en niet over een aangevallen veld.",
+  "En passant: een pion die twee velden gaat, kan geslagen worden alsof hij er één ging. Een pion op de laatste rij wordt een dame - of zeg welk stuk.",
+  "Schaak betekent dat de koning wordt aangevallen: hij moet meteen gered worden. Schaakmat wint. Pat, drie keer dezelfde stelling, vijftig zetten zonder slaan of pionzet, of te weinig stukken om mat te zetten: remise.",
+  "Op een echt bord: zet de stukken van Emkay zoals hij zegt. Zeg terug om een zet terug te nemen, of vraag om een tip."
+ ],
+ "castle": [
+  "rokade",
+  "rokeren"
+ ],
+ "castle_short": [
+  "korte rokade",
+  "rokade kort",
+  "rokeer kort"
+ ],
+ "castle_long": [
+  "lange rokade",
+  "rokade lang",
+  "rokeer lang"
+ ],
+ "pieces": {
+  "k": [
+   "koning"
+  ],
+  "q": [
+   "dame",
+   "koningin"
+  ],
+  "r": [
+   "toren"
+  ],
+  "b": [
+   "loper"
+  ],
+  "n": [
+   "paard"
+  ],
+  "p": [
+   "pion"
+  ]
+ },
+ "piece_name": {
+  "k": "de koning",
+  "q": "de dame",
+  "r": "de toren",
+  "b": "de loper",
+  "n": "het paard",
+  "p": "de pion"
+ },
+ "promo_name": {
+  "q": "een dame",
+  "r": "een toren",
+  "b": "een loper",
+  "n": "een paard"
+ },
+ "castle_side": {
+  "short": "kort",
+  "long": "lang"
+ },
+ "spoken": [],
+ "say": {
+  "intro": "Welkom bij Schaken!",
+  "welcome_back": "Welkom terug bij Schaken.",
+  "bye": "Het spel is bewaard. Zeg speel schaak om verder te gaan.",
+  "list": "{items} en {last}",
+  "none": "geen",
+  "intro_white": "Jij speelt wit en begint; ik speel zwart. Zeg een zet als van en naar - e2 naar e4 - of het stuk en waarheen: paard naar f3. Speel je op een echt bord? Zet dan mijn stukken zoals ik zeg.",
+  "intro_black": "Jij speelt zwart; ik speel wit en begin. Zeg een zet als van en naar - e7 naar e5 - of het stuk en waarheen: paard naar f6. Speel je op een echt bord? Zet dan mijn stukken zoals ik zeg.",
+  "your_turn": "Jouw zet.",
+  "your_turn_check": "Jouw zet - je staat schaak.",
+  "you_move": "Je zet {piece} van {frm} naar {to}.",
+  "you_move_take": "Je zet {piece} van {frm} naar {to} en slaat {taken}.",
+  "i_move": "Ik zet {piece} van {frm} naar {to}.",
+  "i_move_take": "Ik zet {piece} van {frm} naar {to} en sla {taken}.",
+  "you_castle": "Je rokeert {side}.",
+  "i_castle": "Ik rokeer {side}: de koning van {kfrm} naar {kto}, en de toren van {rfrm} naar {rto}.",
+  "en_passant": "En passant - haal de pion op {sq} weg.",
+  "promoted": "De pion wordt {piece}.",
+  "check": "Schaak!",
+  "mate_you_win": "Schaakmat - jij wint! Goed gespeeld! Zeg nieuw spel voor nog een.",
+  "mate_i_win": "Schaakmat - ik win. Goed spel! Zeg nieuw spel voor nog een.",
+  "stalemate": "Pat - het is remise.",
+  "draw_fifty": "Vijftig zetten zonder slaan of pionzet - het is remise.",
+  "draw_repeat": "Dezelfde stelling voor de derde keer - het is remise.",
+  "draw_material": "Geen van ons kan nog mat zetten - het is remise.",
+  "resigned": "Je geeft op - ik win. Goed spel! Zeg nieuw spel voor nog een.",
+  "status": "Jij hebt {you} stukken, ik heb er {me}.",
+  "say_move": "Zeg een zet als van en naar, bijvoorbeeld e2 naar e4, of het stuk en het veld: paard naar f3.",
+  "no_piece": "Op {sq} staat geen stuk van jou.",
+  "illegal": "{piece} op {frm} kan niet naar {to}.",
+  "illegal_check": "Dat niet - dan staat je koning schaak.",
+  "which": "Welke: {options}?",
+  "from_sq": "{piece} van {sq}",
+  "where_to": "{piece} op {frm} kan naar {squares}. Waarheen?",
+  "cannot_go": "{piece} op {frm} kan niet zetten.",
+  "none_to": "Geen van je stukken kan naar {to}.",
+  "piece_cannot": "{piece} kan niet naar {to}.",
+  "which_castle": "Korte of lange rokade?",
+  "cannot_castle": "Je kunt nu niet rokeren.",
+  "hint_move": "Probeer {piece} van {frm} naar {to}.",
+  "undone": "Ik heb jouw laatste zet en de mijne teruggenomen.",
+  "nothing_to_undo": "Er is niets terug te nemen.",
+  "help": "Zeg een zet als van en naar - e2 naar e4 - of het stuk en het veld: paard naar f3, korte rokade. Zeg terug om een zet terug te nemen, vraag om een tip, wat mijn zet was of hoeveel stukken we hebben, of zeg ik geef op.",
+  "list_or": "{items} of {last}"
+ },
+ "panel": {
+  "you": "Jij",
+  "emkay": "Emkay",
+  "your_turn": "Jouw zet",
+  "check": "Schaak!",
+  "won": "Jij wint!",
+  "lost": "Emkay wint",
+  "draw": "Remise"
+ },
+ "store": {
+  "name": "Schaken",
+  "description": "Schaken tegen Emkay met je stem. Zeg een zet als van en naar - \"e2 naar e4\" - of het stuk en het veld: \"paard naar f3\", \"korte rokade\". Makkelijk, normaal of moeilijk, wit of zwart. Speel op het scherm of op je eigen bord - zet de stukken van Emkay zoals hij zegt. Zeg \"speel schaak\".",
+  "examples": [
+   "speel schaak",
+   "e2 naar e4",
+   "paard naar f3",
+   "korte rokade",
+   "wat was je zet",
+   "geef me een tip",
+   "terug",
+   "speel schaak als zwart",
+   "laat de regels zien"
+  ]
+ },
+ "cp": {
+  "title": "Schaken",
+  "game": "Het spel",
+  "none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+  "playing": "Het spel is nu bezig.",
+  "play": "Speel op het apparaat",
+  "started": "Het begint op het apparaat.",
+  "reset": "Opnieuw beginnen",
+  "was_reset": "Het bewaarde spel is weg.",
+  "confirm_reset": "Het bewaarde spel weggooien?",
+  "stop": "Stop het spel",
+  "settings": "Instellingen",
+  "pictures": "Afbeeldingen tonen",
+  "layout": "Schermstand",
+  "layout_auto": "Zoals het scherm staat",
+  "layout_portrait": "Staand",
+  "layout_landscape": "Liggend",
+  "pieces": "Stukken (jij – Emkay)",
+  "colour": "Je speelt"
+ },
+ "cp_colour": {
+  "label": "Je speelt",
+  "white": "Wit",
+  "black": "Zwart"
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pip_spec": "ovos-skill-chess",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Schack",
+  "description": "Schack mot Emkay med rösten. Säg ett drag som från och till - \"e2 till e4\" - eller pjäsen och rutan: \"springare till f3\", \"kort rockad\". Lätt, normal eller svår, vit eller svart. Spela på skärmen eller på ditt eget bräde - flytta Emkays pjäser som den säger. Säg \"spela schack\".",
+  "examples": [
+    "spela schack",
+    "e2 till e4",
+    "springare till f3",
+    "kort rockad",
+    "vad var ditt drag",
+    "ge mig ett tips",
+    "ångra",
+    "spela schack som svart",
+    "visa reglerna"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png"
+}

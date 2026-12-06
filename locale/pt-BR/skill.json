@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pip_spec": "ovos-skill-chess",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Xadrez",
+  "description": "Xadrez contra a Emkay com a voz. Diga uma jogada como de e para - \"e2 para e4\" - ou a peça e a casa: \"cavalo para f3\", \"roque pequeno\". Fácil, normal ou difícil, brancas ou pretas. Jogue na tela ou no seu próprio tabuleiro - mova as peças da Emkay como ela disser. Diga \"jogar xadrez\".",
+  "examples": [
+    "jogar xadrez",
+    "e2 para e4",
+    "cavalo para f3",
+    "roque pequeno",
+    "qual foi sua jogada",
+    "me dá uma dica",
+    "desfazer",
+    "jogar xadrez com as pretas",
+    "mostre as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png"
+}

@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pip_spec": "ovos-skill-chess",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Chess",
+  "description": "Chess against Emkay, by voice. Say a move as from and to - \"e2 to e4\" - or the piece and the square: \"knight to f3\", \"castle short\". Easy, normal or hard, white or black. Play on the screen or on your own board - move Emkay's pieces as it says. Say \"play chess\".",
+  "examples": [
+    "play chess",
+    "e2 to e4",
+    "knight to f3",
+    "castle short",
+    "what was your move",
+    "give me a hint",
+    "undo",
+    "play chess as black",
+    "show the rules"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png"
+}

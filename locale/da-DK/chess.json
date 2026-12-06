@@ -1,0 +1,284 @@
+{
+ "lang": "da",
+ "title": "Skak",
+ "names": [
+  "skak",
+  "et parti skak",
+  "skakspillet"
+ ],
+ "levels": {
+  "easy": [
+   "let",
+   "nem",
+   "nemt",
+   "for børn"
+  ],
+  "hard": [
+   "svær",
+   "svært",
+   "hård"
+  ]
+ },
+ "colours": {
+  "white": [
+   "som hvid",
+   "med hvid",
+   "hvid"
+  ],
+  "black": [
+   "som sort",
+   "med sort",
+   "sort"
+  ]
+ },
+ "help": [
+  "hjælp",
+  "hvordan spiller man",
+  "hvad skal jeg sige",
+  "hvad skal jeg gøre"
+ ],
+ "status_q": [
+  "hvor mange brikker",
+  "stillingen",
+  "hvordan går det",
+  "status"
+ ],
+ "repeat": [
+  "gentag",
+  "sig det igen",
+  "hvad gjorde du",
+  "hvad var dit træk",
+  "dit træk"
+ ],
+ "hint": [
+  "et tip",
+  "giv mig et tip",
+  "hjælp mig med et træk",
+  "hvad skal jeg flytte",
+  "foreslå et træk",
+  "tip"
+ ],
+ "undo": [
+  "fortryd",
+  "tag det tilbage",
+  "tag trækket tilbage",
+  "gå tilbage",
+  "fortryder"
+ ],
+ "resign": [
+  "jeg giver op",
+  "jeg opgiver",
+  "giv op"
+ ],
+ "quit": [
+  "stop med at spille",
+  "stop spillet",
+  "jeg vil stoppe",
+  "sæt spillet på pause",
+  "afslut spillet"
+ ],
+ "restart": [
+  "start forfra",
+  "fra begyndelsen",
+  "nyt spil"
+ ],
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du spiller hvid og begynder - eller sort, hvis du beder om det. Sig et træk som fra og til - e2 til e4 - eller brikken og hvor den skal hen: springer til f3.",
+  "Hver brik går på sin måde: kongen ét felt i alle retninger, dronningen så langt hun vil i alle linjer, tårnet lige ud, løberen på skrå, springeren i et L, bonden ét felt frem (to fra sit første felt), og den slår på skrå.",
+  "Rokade: sig rokade kort eller rokade lang. Kongen går to felter mod tårnet, og tårnet springer over den - ikke mens kongen står i skak, og ikke gennem et angrebet felt.",
+  "En passant: en bonde, der går to felter, kan slås, som om den kun gik ét. En bonde på sidste række bliver en dronning - eller sig hvilken brik.",
+  "Skak betyder, at kongen er angrebet: den skal reddes med det samme. Skakmat vinder. Pat, samme stilling tre gange, halvtreds træk uden slag eller bondetræk, eller for få brikker til at sætte mat: remis.",
+  "På et rigtigt bræt: flyt Emkays brikker, som den siger. Sig fortryd for at tage et træk tilbage, eller bed om et tip."
+ ],
+ "castle": [
+  "rokade",
+  "rokér",
+  "rokere"
+ ],
+ "castle_short": [
+  "rokade kort",
+  "kort rokade",
+  "rokér kort",
+  "rokere kort",
+  "lille rokade"
+ ],
+ "castle_long": [
+  "rokade lang",
+  "lang rokade",
+  "rokér langt",
+  "rokere langt",
+  "store rokade",
+  "stor rokade"
+ ],
+ "pieces": {
+  "k": [
+   "kongen",
+   "konge"
+  ],
+  "q": [
+   "dronningen",
+   "dronning",
+   "damen",
+   "dame"
+  ],
+  "r": [
+   "tårnet",
+   "tårn"
+  ],
+  "b": [
+   "løberen",
+   "løber"
+  ],
+  "n": [
+   "springeren",
+   "springer",
+   "hesten",
+   "hest"
+  ],
+  "p": [
+   "bonden",
+   "bonde"
+  ]
+ },
+ "piece_name": {
+  "k": "kongen",
+  "q": "dronningen",
+  "r": "tårnet",
+  "b": "løberen",
+  "n": "springeren",
+  "p": "bonden"
+ },
+ "promo_name": {
+  "q": "en dronning",
+  "r": "et tårn",
+  "b": "en løber",
+  "n": "en springer"
+ },
+ "castle_side": {
+  "short": "kort",
+  "long": "langt"
+ },
+ "spoken": [
+  [
+   "be",
+   "b"
+  ],
+  [
+   "se",
+   "c"
+  ],
+  [
+   "de",
+   "d"
+  ],
+  [
+   "ge",
+   "g"
+  ],
+  [
+   "hå",
+   "h"
+  ]
+ ],
+ "say": {
+  "intro": "Velkommen til Skak!",
+  "welcome_back": "Velkommen tilbage til Skak.",
+  "bye": "Spillet er gemt. Sig spil skak for at fortsætte.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "intro_white": "Du spiller hvid og begynder; jeg spiller sort. Sig et træk som fra og til - e2 til e4 - eller brikken og hvor den skal hen: springer til f3. Spiller du på et rigtigt bræt? Så flyt mine brikker, som jeg siger.",
+  "intro_black": "Du spiller sort; jeg spiller hvid og begynder. Sig et træk som fra og til - e7 til e5 - eller brikken og hvor den skal hen: springer til f6. Spiller du på et rigtigt bræt? Så flyt mine brikker, som jeg siger.",
+  "your_turn": "Dit træk.",
+  "your_turn_check": "Dit træk - du står i skak.",
+  "you_move": "Du flytter {piece} fra {frm} til {to}.",
+  "you_move_take": "Du flytter {piece} fra {frm} til {to} og slår {taken}.",
+  "i_move": "Jeg flytter {piece} fra {frm} til {to}.",
+  "i_move_take": "Jeg flytter {piece} fra {frm} til {to} og slår {taken}.",
+  "you_castle": "Du rokerer {side}.",
+  "i_castle": "Jeg rokerer {side}: kongen fra {kfrm} til {kto}, og tårnet fra {rfrm} til {rto}.",
+  "en_passant": "En passant - fjern bonden på {sq}.",
+  "promoted": "Bonden bliver {piece}.",
+  "check": "Skak!",
+  "mate_you_win": "Skakmat - du vinder! Godt spillet! Sig nyt spil for et til.",
+  "mate_i_win": "Skakmat - jeg vinder. Godt spil! Sig nyt spil for et til.",
+  "stalemate": "Pat - det er remis.",
+  "draw_fifty": "Halvtreds træk uden slag eller bondetræk - det er remis.",
+  "draw_repeat": "Samme stilling for tredje gang - det er remis.",
+  "draw_material": "Ingen af os kan sætte mat mere - det er remis.",
+  "resigned": "Du giver op - jeg vinder. Godt spil! Sig nyt spil for et til.",
+  "status": "Du har {you} brikker, jeg har {me}.",
+  "say_move": "Sig et træk som fra og til, for eksempel e2 til e4, eller brikken og feltet: springer til f3.",
+  "no_piece": "Der står ingen brik af dine på {sq}.",
+  "illegal": "{piece} på {frm} kan ikke gå til {to}.",
+  "illegal_check": "Ikke det - så ville din konge stå i skak.",
+  "which": "Hvilken: {options}?",
+  "from_sq": "{piece} fra {sq}",
+  "where_to": "{piece} på {frm} kan gå til {squares}. Hvorhen?",
+  "cannot_go": "{piece} på {frm} kan ikke flytte.",
+  "none_to": "Ingen af dine brikker kan gå til {to}.",
+  "piece_cannot": "{piece} kan ikke gå til {to}.",
+  "which_castle": "Rokade kort eller lang?",
+  "cannot_castle": "Du kan ikke rokere nu.",
+  "hint_move": "Prøv {piece} fra {frm} til {to}.",
+  "undone": "Jeg tog dit sidste træk og mit tilbage.",
+  "nothing_to_undo": "Der er ikke noget at tage tilbage.",
+  "help": "Sig et træk som fra og til - e2 til e4 - eller brikken og feltet: springer til f3, rokade kort. Sig fortryd for at tage et træk tilbage, bed om et tip, spørg hvad mit træk var eller hvor mange brikker vi har, eller sig jeg giver op.",
+  "list_or": "{items} eller {last}"
+ },
+ "panel": {
+  "you": "Dig",
+  "emkay": "Emkay",
+  "your_turn": "Dit træk",
+  "check": "Skak!",
+  "won": "Du vandt!",
+  "lost": "Emkay vandt",
+  "draw": "Remis"
+ },
+ "store": {
+  "name": "Skak",
+  "description": "Skak mod Emkay med stemmen. Sig et træk som fra og til - \"e2 til e4\" - eller brikken og feltet: \"springer til f3\", \"rokade kort\". Let, normal eller svær, hvid eller sort. Spil på skærmen eller på dit eget bræt - flyt Emkays brikker, som den siger. Sig \"spil skak\".",
+  "examples": [
+   "spil skak",
+   "e2 til e4",
+   "springer til f3",
+   "rokade kort",
+   "hvad var dit træk",
+   "giv mig et tip",
+   "fortryd",
+   "spil skak som sort",
+   "vis reglerne"
+  ]
+ },
+ "cp": {
+  "title": "Skak",
+  "game": "Spillet",
+  "none": "Intet gemt spil – sig spil for at starte et.",
+  "playing": "Spillet er i gang nu.",
+  "play": "Spil på enheden",
+  "started": "Det starter på enheden.",
+  "reset": "Start forfra",
+  "was_reset": "Det gemte spil er væk.",
+  "confirm_reset": "Smid det gemte spil væk?",
+  "stop": "Stop spillet",
+  "settings": "Indstillinger",
+  "pictures": "Vis billeder",
+  "layout": "Skærmens retning",
+  "layout_auto": "Som skærmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "pieces": "Brikker (dig – Emkay)",
+  "colour": "Du spiller"
+ },
+ "cp_colour": {
+  "label": "Du spiller",
+  "white": "Hvid",
+  "black": "Sort"
+ }
+}

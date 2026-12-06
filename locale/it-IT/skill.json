@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pip_spec": "ovos-skill-chess",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Scacchi",
+  "description": "Scacchi contro Emkay con la voce. Di' una mossa come da e a - \"e2 a e4\" - o il pezzo e la casa: \"cavallo in f3\", \"arrocco corto\". Facile, normale o difficile, bianco o nero. Gioca sullo schermo o sulla tua scacchiera - muovi i pezzi di Emkay come dice. Di' \"gioca a scacchi\".",
+  "examples": [
+    "gioca a scacchi",
+    "e2 a e4",
+    "cavallo in f3",
+    "arrocco corto",
+    "qual era la tua mossa",
+    "dammi un suggerimento",
+    "annulla",
+    "gioca a scacchi con il nero",
+    "mostra le regole"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png"
+}

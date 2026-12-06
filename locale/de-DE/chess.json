@@ -1,0 +1,248 @@
+{
+ "lang": "de",
+ "title": "Schach",
+ "names": [
+  "schach",
+  "eine partie schach",
+  "das schachspiel"
+ ],
+ "levels": {
+  "easy": [
+   "leicht",
+   "einfach",
+   "für kinder"
+  ],
+  "hard": [
+   "schwer",
+   "schwierig"
+  ]
+ },
+ "colours": {
+  "white": [
+   "als weiß",
+   "mit weiß",
+   "weiß"
+  ],
+  "black": [
+   "als schwarz",
+   "mit schwarz",
+   "schwarz"
+  ]
+ },
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was soll ich sagen",
+  "was muss ich tun"
+ ],
+ "status_q": [
+  "wie viele figuren",
+  "spielstand",
+  "wie stehe ich",
+  "status"
+ ],
+ "repeat": [
+  "wiederhole",
+  "sag das nochmal",
+  "was hast du gemacht",
+  "was war dein zug",
+  "dein zug"
+ ],
+ "hint": [
+  "ein tipp",
+  "gib mir einen tipp",
+  "hilf mir",
+  "was soll ich ziehen",
+  "schlag einen zug vor",
+  "tipp"
+ ],
+ "undo": [
+  "zurück",
+  "nimm das zurück",
+  "zug zurücknehmen",
+  "rückgängig"
+ ],
+ "resign": [
+  "ich gebe auf",
+  "aufgeben"
+ ],
+ "quit": [
+  "hör auf zu spielen",
+  "spiel beenden",
+  "ich will aufhören",
+  "spiel pausieren",
+  "stopp das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neu anfangen",
+  "neues spiel"
+ ],
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "rules_heading": "Regeln",
+ "rules_page": [
+  "Du spielst Weiß und fängst an - oder Schwarz, wenn du willst. Sag einen Zug als von und nach - e2 nach e4 - oder die Figur und wohin: Springer nach f3.",
+  "Jede Figur zieht auf ihre Art: der König ein Feld in jede Richtung, die Dame beliebig weit in jeder Linie, der Turm gerade, der Läufer schräg, der Springer im L, der Bauer ein Feld vor (zwei vom Startfeld), und er schlägt schräg.",
+  "Rochade: sag kurze Rochade oder lange Rochade. Der König zieht zwei Felder zum Turm, und der Turm springt über ihn - nicht im Schach und nicht über ein angegriffenes Feld.",
+  "En passant: ein Bauer, der zwei Felder zieht, kann geschlagen werden, als wäre er eins gezogen. Ein Bauer auf der letzten Reihe wird Dame - oder sag, welche Figur.",
+  "Schach heißt, der König wird angegriffen: er muss sofort gerettet werden. Schachmatt gewinnt. Patt, dreimal dieselbe Stellung, fünfzig Züge ohne Schlagen oder Bauernzug oder zu wenig Material zum Mattsetzen: remis.",
+  "Auf einem echten Brett: zieh Emkays Figuren, wie es sagt. Sag zurück, um einen Zug zurückzunehmen, oder frag nach einem Tipp."
+ ],
+ "castle": [
+  "rochade",
+  "rochieren"
+ ],
+ "castle_short": [
+  "kurze rochade",
+  "rochade kurz",
+  "rochiere kurz",
+  "kleine rochade"
+ ],
+ "castle_long": [
+  "lange rochade",
+  "rochade lang",
+  "rochiere lang",
+  "große rochade"
+ ],
+ "pieces": {
+  "k": [
+   "könig"
+  ],
+  "q": [
+   "dame",
+   "königin"
+  ],
+  "r": [
+   "turm"
+  ],
+  "b": [
+   "läufer"
+  ],
+  "n": [
+   "springer",
+   "pferd"
+  ],
+  "p": [
+   "bauer",
+   "bauern"
+  ]
+ },
+ "piece_name": {
+  "k": "den König",
+  "q": "die Dame",
+  "r": "den Turm",
+  "b": "den Läufer",
+  "n": "den Springer",
+  "p": "den Bauern"
+ },
+ "promo_name": {
+  "q": "eine Dame",
+  "r": "ein Turm",
+  "b": "ein Läufer",
+  "n": "ein Springer"
+ },
+ "castle_side": {
+  "short": "kurz",
+  "long": "lang"
+ },
+ "spoken": [],
+ "say": {
+  "intro": "Willkommen beim Schach!",
+  "welcome_back": "Willkommen zurück beim Schach.",
+  "bye": "Das Spiel ist gespeichert. Sag spiele Schach, um weiterzumachen.",
+  "list": "{items} und {last}",
+  "none": "keine",
+  "intro_white": "Du spielst Weiß und fängst an; ich spiele Schwarz. Sag einen Zug als von und nach - e2 nach e4 - oder die Figur und wohin: Springer nach f3. Spielst du auf einem echten Brett? Dann zieh meine Figuren, wie ich es sage.",
+  "intro_black": "Du spielst Schwarz; ich spiele Weiß und fange an. Sag einen Zug als von und nach - e7 nach e5 - oder die Figur und wohin: Springer nach f6. Spielst du auf einem echten Brett? Dann zieh meine Figuren, wie ich es sage.",
+  "your_turn": "Dein Zug.",
+  "your_turn_check": "Dein Zug - du stehst im Schach.",
+  "you_move": "Du ziehst {piece} von {frm} nach {to}.",
+  "you_move_take": "Du ziehst {piece} von {frm} nach {to} und schlägst {taken}.",
+  "i_move": "Ich ziehe {piece} von {frm} nach {to}.",
+  "i_move_take": "Ich ziehe {piece} von {frm} nach {to} und schlage {taken}.",
+  "you_castle": "Du rochierst {side}.",
+  "i_castle": "Ich rochiere {side}: den König von {kfrm} nach {kto} und den Turm von {rfrm} nach {rto}.",
+  "en_passant": "En passant - nimm den Bauern auf {sq} vom Brett.",
+  "promoted": "Der Bauer wird {piece}.",
+  "check": "Schach!",
+  "mate_you_win": "Schachmatt - du gewinnst! Gut gespielt! Sag neues Spiel für noch eins.",
+  "mate_i_win": "Schachmatt - ich gewinne. Gutes Spiel! Sag neues Spiel für noch eins.",
+  "stalemate": "Patt - unentschieden.",
+  "draw_fifty": "Fünfzig Züge ohne Schlagen oder Bauernzug - unentschieden.",
+  "draw_repeat": "Dieselbe Stellung zum dritten Mal - unentschieden.",
+  "draw_material": "Keiner von uns kann noch mattsetzen - unentschieden.",
+  "resigned": "Du gibst auf - ich gewinne. Gutes Spiel! Sag neues Spiel für noch eins.",
+  "status": "Du hast {you} Figuren, ich habe {me}.",
+  "say_move": "Sag einen Zug als von und nach, zum Beispiel e2 nach e4, oder die Figur und das Feld: Springer nach f3.",
+  "no_piece": "Auf {sq} steht keine Figur von dir.",
+  "illegal": "Du kannst {piece} nicht von {frm} nach {to} ziehen.",
+  "illegal_check": "Das nicht - dann stünde dein König im Schach.",
+  "which": "Welchen: {options}?",
+  "from_sq": "{piece} auf {sq}",
+  "where_to": "Von {frm} aus kannst du nach {squares}. Wohin?",
+  "cannot_go": "Von {frm} aus gibt es keinen Zug.",
+  "none_to": "Keine deiner Figuren kann nach {to}.",
+  "piece_cannot": "Du kannst {piece} nicht nach {to} ziehen.",
+  "which_castle": "Kurze oder lange Rochade?",
+  "cannot_castle": "Du kannst jetzt nicht rochieren.",
+  "hint_move": "Zieh {piece} von {frm} nach {to}.",
+  "undone": "Ich habe deinen letzten Zug und meinen zurückgenommen.",
+  "nothing_to_undo": "Es gibt nichts zurückzunehmen.",
+  "help": "Sag einen Zug als von und nach - e2 nach e4 - oder die Figur und das Feld: Springer nach f3, kurze Rochade. Sag zurück, um einen Zug zurückzunehmen, frag nach einem Tipp, nach meinem Zug oder wie viele Figuren wir haben, oder sag ich gebe auf.",
+  "list_or": "{items} oder {last}"
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Dein Zug",
+  "check": "Schach!",
+  "won": "Du hast gewonnen!",
+  "lost": "Emkay hat gewonnen",
+  "draw": "Remis"
+ },
+ "store": {
+  "name": "Schach",
+  "description": "Schach gegen Emkay per Stimme. Sag einen Zug als von und nach - \"e2 nach e4\" - oder die Figur und das Feld: \"Springer nach f3\", \"kurze Rochade\". Leicht, normal oder schwer, Weiß oder Schwarz. Spiel auf dem Bildschirm oder auf deinem eigenen Brett - zieh Emkays Figuren, wie es sagt. Sag \"spiele Schach\".",
+  "examples": [
+   "spiele Schach",
+   "e2 nach e4",
+   "Springer nach f3",
+   "kurze Rochade",
+   "was war dein Zug",
+   "gib mir einen Tipp",
+   "zurück",
+   "spiele Schach als Schwarz",
+   "zeig die Regeln"
+  ]
+ },
+ "cp": {
+  "title": "Schach",
+  "game": "Das Spiel",
+  "none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+  "playing": "Das Spiel läuft gerade.",
+  "play": "Auf dem Gerät spielen",
+  "started": "Es startet auf dem Gerät.",
+  "reset": "Neu anfangen",
+  "was_reset": "Das gespeicherte Spiel ist weg.",
+  "confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+  "stop": "Spiel beenden",
+  "settings": "Einstellungen",
+  "pictures": "Bilder zeigen",
+  "layout": "Bildschirmausrichtung",
+  "layout_auto": "Wie der Bildschirm steht",
+  "layout_portrait": "Hochformat",
+  "layout_landscape": "Querformat",
+  "pieces": "Figuren (du – Emkay)",
+  "colour": "Du spielst"
+ },
+ "cp_colour": {
+  "label": "Du spielst",
+  "white": "Weiß",
+  "black": "Schwarz"
+ }
+}

@@ -1,0 +1,253 @@
+{
+ "lang": "sv",
+ "title": "Schack",
+ "names": [
+  "schack",
+  "ett parti schack",
+  "schackspelet"
+ ],
+ "levels": {
+  "easy": [
+   "lätt",
+   "enkel",
+   "för barn"
+  ],
+  "hard": [
+   "svår",
+   "svårt"
+  ]
+ },
+ "colours": {
+  "white": [
+   "som vit",
+   "med vit",
+   "vit"
+  ],
+  "black": [
+   "som svart",
+   "med svart",
+   "svart"
+  ]
+ },
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag säga",
+  "vad ska jag göra"
+ ],
+ "status_q": [
+  "hur många pjäser",
+  "ställningen",
+  "hur går det",
+  "status"
+ ],
+ "repeat": [
+  "upprepa",
+  "säg det igen",
+  "vad gjorde du",
+  "vad var ditt drag",
+  "ditt drag"
+ ],
+ "hint": [
+  "ett tips",
+  "ge mig ett tips",
+  "hjälp mig",
+  "vad ska jag flytta",
+  "föreslå ett drag",
+  "tips"
+ ],
+ "undo": [
+  "ångra",
+  "ta tillbaka",
+  "ta tillbaka draget",
+  "backa"
+ ],
+ "resign": [
+  "jag ger upp",
+  "ge upp"
+ ],
+ "quit": [
+  "sluta spela",
+  "avsluta spelet",
+  "jag vill sluta",
+  "pausa spelet",
+  "stoppa spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du spelar vit och börjar - eller svart, om du ber om det. Säg ett drag som från och till - e2 till e4 - eller pjäsen och vart den ska: springare till f3.",
+  "Varje pjäs går på sitt sätt: kungen en ruta åt alla håll, damen så långt hon vill i alla linjer, tornet rakt, löparen snett, springaren i ett L, bonden en ruta framåt (två från sin första ruta), och den slår snett.",
+  "Rockad: säg kort rockad eller lång rockad. Kungen går två rutor mot tornet, och tornet hoppar över den - inte i schack, och inte genom en anfallen ruta.",
+  "En passant: en bonde som går två rutor kan slås som om den bara gått en. En bonde på sista raden blir en dam - eller säg vilken pjäs.",
+  "Schack betyder att kungen är anfallen: den måste räddas direkt. Schack matt vinner. Patt, samma ställning tre gånger, femtio drag utan slag eller bonddrag, eller för få pjäser för att göra matt: remi.",
+  "På ett riktigt bräde: flytta Emkays pjäser som den säger. Säg ångra för att ta tillbaka ett drag, eller be om ett tips."
+ ],
+ "castle": [
+  "rockad",
+  "rockera"
+ ],
+ "castle_short": [
+  "kort rockad",
+  "rockera kort",
+  "rockad kort"
+ ],
+ "castle_long": [
+  "lång rockad",
+  "rockera långt",
+  "rockad lång"
+ ],
+ "pieces": {
+  "k": [
+   "kungen",
+   "kung"
+  ],
+  "q": [
+   "damen",
+   "dam",
+   "drottningen",
+   "drottning"
+  ],
+  "r": [
+   "tornet",
+   "torn"
+  ],
+  "b": [
+   "löparen",
+   "löpare"
+  ],
+  "n": [
+   "springaren",
+   "springare",
+   "hästen",
+   "häst"
+  ],
+  "p": [
+   "bonden",
+   "bonde"
+  ]
+ },
+ "piece_name": {
+  "k": "kungen",
+  "q": "damen",
+  "r": "tornet",
+  "b": "löparen",
+  "n": "springaren",
+  "p": "bonden"
+ },
+ "promo_name": {
+  "q": "en dam",
+  "r": "ett torn",
+  "b": "en löpare",
+  "n": "en springare"
+ },
+ "castle_side": {
+  "short": "kort",
+  "long": "lång"
+ },
+ "spoken": [],
+ "say": {
+  "intro": "Välkommen till Schack!",
+  "welcome_back": "Välkommen tillbaka till Schack.",
+  "bye": "Spelet är sparat. Säg spela schack för att fortsätta.",
+  "list": "{items} och {last}",
+  "none": "inga",
+  "intro_white": "Du spelar vit och börjar; jag spelar svart. Säg ett drag som från och till - e2 till e4 - eller pjäsen och vart den ska: springare till f3. Spelar du på ett riktigt bräde? Flytta då mina pjäser som jag säger.",
+  "intro_black": "Du spelar svart; jag spelar vit och börjar. Säg ett drag som från och till - e7 till e5 - eller pjäsen och vart den ska: springare till f6. Spelar du på ett riktigt bräde? Flytta då mina pjäser som jag säger.",
+  "your_turn": "Ditt drag.",
+  "your_turn_check": "Ditt drag - du står i schack.",
+  "you_move": "Du flyttar {piece} från {frm} till {to}.",
+  "you_move_take": "Du flyttar {piece} från {frm} till {to} och slår {taken}.",
+  "i_move": "Jag flyttar {piece} från {frm} till {to}.",
+  "i_move_take": "Jag flyttar {piece} från {frm} till {to} och slår {taken}.",
+  "you_castle": "Du gör {side} rockad.",
+  "i_castle": "Jag gör {side} rockad: kungen från {kfrm} till {kto}, och tornet från {rfrm} till {rto}.",
+  "en_passant": "En passant - ta bort bonden på {sq}.",
+  "promoted": "Bonden blir {piece}.",
+  "check": "Schack!",
+  "mate_you_win": "Schack matt - du vinner! Bra spelat! Säg nytt spel för ett till.",
+  "mate_i_win": "Schack matt - jag vinner. Bra spel! Säg nytt spel för ett till.",
+  "stalemate": "Patt - det är remi.",
+  "draw_fifty": "Femtio drag utan slag eller bonddrag - det är remi.",
+  "draw_repeat": "Samma ställning för tredje gången - det är remi.",
+  "draw_material": "Ingen av oss kan göra matt längre - det är remi.",
+  "resigned": "Du ger upp - jag vinner. Bra spel! Säg nytt spel för ett till.",
+  "status": "Du har {you} pjäser, jag har {me}.",
+  "say_move": "Säg ett drag som från och till, till exempel e2 till e4, eller pjäsen och rutan: springare till f3.",
+  "no_piece": "Det står ingen pjäs av dina på {sq}.",
+  "illegal": "{piece} på {frm} kan inte gå till {to}.",
+  "illegal_check": "Inte det - då står din kung i schack.",
+  "which": "Vilken: {options}?",
+  "from_sq": "{piece} från {sq}",
+  "where_to": "{piece} på {frm} kan gå till {squares}. Vart?",
+  "cannot_go": "{piece} på {frm} kan inte flytta.",
+  "none_to": "Ingen av dina pjäser kan gå till {to}.",
+  "piece_cannot": "{piece} kan inte gå till {to}.",
+  "which_castle": "Kort eller lång rockad?",
+  "cannot_castle": "Du kan inte rockera nu.",
+  "hint_move": "Prova {piece} från {frm} till {to}.",
+  "undone": "Jag tog tillbaka ditt senaste drag och mitt.",
+  "nothing_to_undo": "Det finns inget att ta tillbaka.",
+  "help": "Säg ett drag som från och till - e2 till e4 - eller pjäsen och rutan: springare till f3, kort rockad. Säg ångra för att ta tillbaka ett drag, be om ett tips, fråga vad mitt drag var eller hur många pjäser vi har, eller säg jag ger upp.",
+  "list_or": "{items} eller {last}"
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Ditt drag",
+  "check": "Schack!",
+  "won": "Du vann!",
+  "lost": "Emkay vann",
+  "draw": "Remi"
+ },
+ "store": {
+  "name": "Schack",
+  "description": "Schack mot Emkay med rösten. Säg ett drag som från och till - \"e2 till e4\" - eller pjäsen och rutan: \"springare till f3\", \"kort rockad\". Lätt, normal eller svår, vit eller svart. Spela på skärmen eller på ditt eget bräde - flytta Emkays pjäser som den säger. Säg \"spela schack\".",
+  "examples": [
+   "spela schack",
+   "e2 till e4",
+   "springare till f3",
+   "kort rockad",
+   "vad var ditt drag",
+   "ge mig ett tips",
+   "ångra",
+   "spela schack som svart",
+   "visa reglerna"
+  ]
+ },
+ "cp": {
+  "title": "Schack",
+  "game": "Spelet",
+  "none": "Inget sparat spel – säg spela för att starta ett.",
+  "playing": "Spelet pågår nu.",
+  "play": "Spela på enheten",
+  "started": "Det startar på enheten.",
+  "reset": "Börja om",
+  "was_reset": "Det sparade spelet är borta.",
+  "confirm_reset": "Släng det sparade spelet?",
+  "stop": "Stoppa spelet",
+  "settings": "Inställningar",
+  "pictures": "Visa bilder",
+  "layout": "Skärmens riktning",
+  "layout_auto": "Som skärmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggande",
+  "pieces": "Pjäser (du – Emkay)",
+  "colour": "Du spelar"
+ },
+ "cp_colour": {
+  "label": "Du spelar",
+  "white": "Vit",
+  "black": "Svart"
+ }
+}

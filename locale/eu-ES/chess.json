@@ -1,0 +1,248 @@
+{
+ "lang": "eu",
+ "title": "Xakea",
+ "names": [
+  "xakea",
+  "xake",
+  "xake partida bat",
+  "xake jokoa"
+ ],
+ "levels": {
+  "easy": [
+   "erraza",
+   "erraz",
+   "umeentzat"
+  ],
+  "hard": [
+   "zaila",
+   "zail"
+  ]
+ },
+ "colours": {
+  "white": [
+   "zuriekin",
+   "zuriak",
+   "zuri"
+  ],
+  "black": [
+   "beltzekin",
+   "beltzak",
+   "beltz"
+  ]
+ },
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer esan behar dut",
+  "zer egin behar dut"
+ ],
+ "status_q": [
+  "zenbat pieza",
+  "markagailua",
+  "nola noa",
+  "egoera"
+ ],
+ "repeat": [
+  "errepikatu",
+  "esan berriro",
+  "zer egin duzu",
+  "zein izan da zure mugimendua",
+  "zure mugimendua"
+ ],
+ "hint": [
+  "aholku bat",
+  "eman aholku bat",
+  "lagundu",
+  "zer mugitu",
+  "proposatu mugimendu bat",
+  "aholkua"
+ ],
+ "undo": [
+  "desegin",
+  "atzera",
+  "kendu mugimendua"
+ ],
+ "resign": [
+  "amore ematen dut",
+  "errenditzen naiz",
+  "utzi egiten dut"
+ ],
+ "quit": [
+  "utzi jokatzeari",
+  "irten jokotik",
+  "gelditu nahi dut",
+  "pausatu jokoa",
+  "gelditu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria"
+ ],
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_heading": "Arauak",
+ "rules_page": [
+  "Zuk zuriekin jokatzen duzu eta zu hasten zara - edo beltzekin, eskatzen baduzu. Esan mugimendu bat nondik eta nora - e2tik e4ra - edo pieza eta nora doan: zalduna f3ra.",
+  "Pieza bakoitza bere erara mugitzen da: erregea lauki bat edozein norabidetan, dama nahi bezain urrun edozein lerrotan, dorrea zuzen, alfila diagonalean, zalduna L eran, peoia lauki bat aurrera (bi hasierako laukitik), eta diagonalean jaten du.",
+  "Enrokea: esan enroke laburra edo enroke luzea. Erregeak bi lauki egiten ditu dorrerantz, eta dorreak gainetik salto egiten du - ez xakean zaudela, ez eraso dagoen lauki batetik pasatuz.",
+  "En passant: bi lauki aurrera egiten dituen peoia lauki bat egin balu bezala jan daiteke. Azken errenkadara iristen den peoia dama bihurtzen da - edo esan zein pieza.",
+  "Xakea esan nahi du erregea erasotua dagoela: berehala salbatu behar da. Xake-matea irabazten du. Ito, hiru aldiz posizio bera, berrogeita hamar mugimendu jan gabe edo peoirik mugitu gabe, edo mate egiteko pieza gutxiegi: berdinketa.",
+  "Benetako taula batean: mugitu Emkayren piezak berak esan bezala. Esan desegin mugimendu bat atzera egiteko, edo eskatu aholku bat."
+ ],
+ "castle": [
+  "enrokea",
+  "enroke"
+ ],
+ "castle_short": [
+  "enroke laburra",
+  "enroke motza"
+ ],
+ "castle_long": [
+  "enroke luzea"
+ ],
+ "pieces": {
+  "k": [
+   "erregea",
+   "errege"
+  ],
+  "q": [
+   "dama",
+   "erregina"
+  ],
+  "r": [
+   "dorrea",
+   "gaztelua",
+   "dorre"
+  ],
+  "b": [
+   "alfila",
+   "alfil"
+  ],
+  "n": [
+   "zalduna",
+   "zaldi",
+   "zaldia"
+  ],
+  "p": [
+   "peoia",
+   "peoi"
+  ]
+ },
+ "piece_name": {
+  "k": "erregea",
+  "q": "dama",
+  "r": "dorrea",
+  "b": "alfila",
+  "n": "zalduna",
+  "p": "peoia"
+ },
+ "promo_name": {
+  "q": "dama",
+  "r": "dorrea",
+  "b": "alfila",
+  "n": "zalduna"
+ },
+ "castle_side": {
+  "short": "laburra",
+  "long": "luzea"
+ },
+ "spoken": [],
+ "say": {
+  "intro": "Ongi etorri Xakera!",
+  "welcome_back": "Ongi etorri berriro Xakera.",
+  "bye": "Jokoa gordeta dago. Esan jokatu xakea jarraitzeko.",
+  "list": "{items} eta {last}",
+  "none": "bat ere ez",
+  "intro_white": "Zuk zuriekin jokatzen duzu eta zu hasten zara; nik beltzekin. Esan mugimendu bat nondik eta nora - e2tik e4ra - edo pieza eta nora doan: zalduna f3ra. Benetako taula batean ari zara? Orduan mugitu nire piezak nik esan bezala.",
+  "intro_black": "Zuk beltzekin jokatzen duzu; nik zuriekin eta ni hasten naiz. Esan mugimendu bat nondik eta nora - e7tik e5era - edo pieza eta nora doan: zalduna f6ra. Benetako taula batean ari zara? Orduan mugitu nire piezak nik esan bezala.",
+  "your_turn": "Zure txanda.",
+  "your_turn_check": "Zure txanda - xakean zaude.",
+  "you_move": "Zuk {piece} mugitzen duzu {frm}tik {to}ra.",
+  "you_move_take": "Zuk {piece} mugitzen duzu {frm}tik {to}ra eta {taken} jaten duzu.",
+  "i_move": "Nik {piece} mugitzen dut {frm}tik {to}ra.",
+  "i_move_take": "Nik {piece} mugitzen dut {frm}tik {to}ra eta {taken} jaten dut.",
+  "you_castle": "Enroke {side} egiten duzu.",
+  "i_castle": "Enroke {side} egiten dut: erregea {kfrm}tik {kto}ra, eta dorrea {rfrm}tik {rto}ra.",
+  "en_passant": "En passant - kendu {sq}ko peoia.",
+  "promoted": "Peoia {piece} bihurtzen da.",
+  "check": "Xake!",
+  "mate_you_win": "Xake-mate - zuk irabazten duzu! Ondo jokatua! Esan joko berria beste baterako.",
+  "mate_i_win": "Xake-mate - nik irabazten dut. Joko ona! Esan joko berria beste baterako.",
+  "stalemate": "Ito - berdinketa.",
+  "draw_fifty": "Berrogeita hamar mugimendu jan gabe edo peoirik mugitu gabe - berdinketa.",
+  "draw_repeat": "Posizio bera hirugarren aldiz - berdinketa.",
+  "draw_material": "Gutako inork ezin du mate egin jada - berdinketa.",
+  "resigned": "Amore ematen duzu - nik irabazten dut. Joko ona! Esan joko berria beste baterako.",
+  "status": "Zuk {you} pieza dituzu, nik {me}.",
+  "say_move": "Esan mugimendu bat nondik eta nora, adibidez e2tik e4ra, edo pieza eta laukia: zalduna f3ra.",
+  "no_piece": "Ez dago zure piezarik {sq}n.",
+  "illegal": "{frm}ko {piece} ezin da {to}ra joan.",
+  "illegal_check": "Hori ez - zure erregea xakean geratuko litzateke.",
+  "which": "Zein: {options}?",
+  "from_sq": "{sq}ko {piece}",
+  "where_to": "{frm}ko {piece} hona joan daiteke: {squares}. Nora?",
+  "cannot_go": "{frm}ko {piece} ezin da mugitu.",
+  "none_to": "Zure piezetako bat ere ezin da {to}ra joan.",
+  "piece_cannot": "{piece} ezin da {to}ra joan.",
+  "which_castle": "Enroke laburra ala luzea?",
+  "cannot_castle": "Orain ezin duzu enrokerik egin.",
+  "hint_move": "Saiatu {piece} {frm}tik {to}ra.",
+  "undone": "Zure azken mugimendua eta nirea desegin ditut.",
+  "nothing_to_undo": "Ez dago ezer desegiteko.",
+  "help": "Esan mugimendu bat nondik eta nora - e2tik e4ra - edo pieza eta laukia: zalduna f3ra, enroke laburra. Esan desegin mugimendu bat atzera egiteko, eskatu aholku bat, galdetu zein izan den nire mugimendua edo zenbat pieza ditugun, edo esan amore ematen dut.",
+  "list_or": "{items} edo {last}"
+ },
+ "panel": {
+  "you": "Zu",
+  "emkay": "Emkay",
+  "your_turn": "Zure txanda",
+  "check": "Xake!",
+  "won": "Irabazi duzu!",
+  "lost": "Emkayk irabazi du",
+  "draw": "Berdinketa"
+ },
+ "store": {
+  "name": "Xakea",
+  "description": "Xakea Emkayren aurka ahotsez. Esan mugimendu bat nondik eta nora - \"e2tik e4ra\" - edo pieza eta laukia: \"zalduna f3ra\", \"enroke laburra\". Erraza, normala edo zaila, zuriak edo beltzak. Jokatu pantailan edo zure taulan - mugitu Emkayren piezak berak esan bezala. Esan \"jokatu xakea\".",
+  "examples": [
+   "jokatu xakea",
+   "e2tik e4ra",
+   "zalduna f3ra",
+   "enroke laburra",
+   "zein izan da zure mugimendua",
+   "eman aholku bat",
+   "desegin",
+   "jokatu xakea beltzekin",
+   "erakutsi arauak"
+  ]
+ },
+ "cp": {
+  "title": "Xakea",
+  "game": "Jokoa",
+  "none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+  "playing": "Jokoa martxan dago.",
+  "play": "Jokatu gailuan",
+  "started": "Gailuan hasten da.",
+  "reset": "Hasi berriro",
+  "was_reset": "Gordetako jokoa ezabatu da.",
+  "confirm_reset": "Gordetako jokoa ezabatu?",
+  "stop": "Gelditu jokoa",
+  "settings": "Ezarpenak",
+  "pictures": "Erakutsi irudiak",
+  "layout": "Pantailaren norabidea",
+  "layout_auto": "Pantaila dagoen bezala",
+  "layout_portrait": "Bertikala",
+  "layout_landscape": "Horizontala",
+  "pieces": "Piezak (zu – Emkay)",
+  "colour": "Zure koloreak"
+ },
+ "cp_colour": {
+  "label": "Zure koloreak",
+  "white": "Zuriak",
+  "black": "Beltzak"
+ }
+}

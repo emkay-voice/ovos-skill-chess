@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pip_spec": "ovos-skill-chess",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Schaken",
+  "description": "Schaken tegen Emkay met je stem. Zeg een zet als van en naar - \"e2 naar e4\" - of het stuk en het veld: \"paard naar f3\", \"korte rokade\". Makkelijk, normaal of moeilijk, wit of zwart. Speel op het scherm of op je eigen bord - zet de stukken van Emkay zoals hij zegt. Zeg \"speel schaak\".",
+  "examples": [
+    "speel schaak",
+    "e2 naar e4",
+    "paard naar f3",
+    "korte rokade",
+    "wat was je zet",
+    "geef me een tip",
+    "terug",
+    "speel schaak als zwart",
+    "laat de regels zien"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png"
+}

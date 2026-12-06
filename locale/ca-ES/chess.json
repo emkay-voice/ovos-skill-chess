@@ -1,0 +1,243 @@
+{
+ "lang": "ca",
+ "title": "Escacs",
+ "names": [
+  "escacs",
+  "els escacs",
+  "una partida d'escacs"
+ ],
+ "levels": {
+  "easy": [
+   "fàcil",
+   "facil",
+   "per a nens"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "colours": {
+  "white": [
+   "amb blanques",
+   "amb les blanques",
+   "blanques"
+  ],
+  "black": [
+   "amb negres",
+   "amb les negres",
+   "negres"
+  ]
+ },
+ "help": [
+  "ajuda",
+  "com es juga",
+  "què he de dir",
+  "què he de fer"
+ ],
+ "status_q": [
+  "quantes peces",
+  "marcador",
+  "com vaig",
+  "estat"
+ ],
+ "repeat": [
+  "repeteix",
+  "torna-ho a dir",
+  "què has fet",
+  "quina ha estat la teva jugada",
+  "la teva jugada"
+ ],
+ "hint": [
+  "una pista",
+  "dona'm una pista",
+  "ajuda'm",
+  "què moc",
+  "suggereix una jugada",
+  "pista"
+ ],
+ "undo": [
+  "desfés",
+  "enrere",
+  "retira la jugada"
+ ],
+ "resign": [
+  "em rendeixo",
+  "abandono",
+  "rendir-se"
+ ],
+ "quit": [
+  "deixa de jugar",
+  "surt del joc",
+  "vull parar",
+  "posa el joc en pausa",
+  "para el joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "des del principi",
+  "joc nou"
+ ],
+ "rules_q": [
+  "mostra les regles",
+  "quines són les regles",
+  "les regles",
+  "regles"
+ ],
+ "rules_heading": "Regles",
+ "rules_page": [
+  "Tu jugues amb blanques i comences - o amb negres, si ho demanes. Digues una jugada com de i a - e2 a e4 - o la peça i on va: cavall a f3.",
+  "Cada peça es mou a la seva manera: el rei una casella en qualsevol direcció, la dama tan lluny com vulgui en qualsevol línia, la torre recte, l'alfil en diagonal, el cavall en L, el peó una casella endavant (dues des de la casella inicial), i menja en diagonal.",
+  "Enroc: digues enroc curt o enroc llarg. El rei va dues caselles cap a la torre, i la torre salta per sobre - no estant en escac, ni passant per una casella atacada.",
+  "En passant: un peó que avança dues caselles pot ser menjat com si n'hagués avançat una. Un peó a l'última fila es converteix en dama - o digues quina peça.",
+  "Escac vol dir que el rei està atacat: cal salvar-lo de seguida. L'escac i mat guanya. Ofegat, tres vegades la mateixa posició, cinquanta jugades sense menjar ni moure un peó, o massa poques peces per fer mat: taules.",
+  "En un tauler de veritat: mou les peces de l'Emkay com digui. Digues desfés per retirar una jugada, o demana una pista."
+ ],
+ "castle": [
+  "enroc",
+  "enrocar"
+ ],
+ "castle_short": [
+  "enroc curt",
+  "enroca curt"
+ ],
+ "castle_long": [
+  "enroc llarg",
+  "enroca llarg"
+ ],
+ "pieces": {
+  "k": [
+   "rei"
+  ],
+  "q": [
+   "dama",
+   "reina"
+  ],
+  "r": [
+   "torre"
+  ],
+  "b": [
+   "alfil"
+  ],
+  "n": [
+   "cavall"
+  ],
+  "p": [
+   "peó",
+   "peo"
+  ]
+ },
+ "piece_name": {
+  "k": "el rei",
+  "q": "la dama",
+  "r": "la torre",
+  "b": "l'alfil",
+  "n": "el cavall",
+  "p": "el peó"
+ },
+ "promo_name": {
+  "q": "una dama",
+  "r": "una torre",
+  "b": "un alfil",
+  "n": "un cavall"
+ },
+ "castle_side": {
+  "short": "curt",
+  "long": "llarg"
+ },
+ "spoken": [],
+ "say": {
+  "intro": "Benvingut als escacs!",
+  "welcome_back": "Benvingut de nou als escacs.",
+  "bye": "La partida està desada. Digues juga a escacs per continuar.",
+  "list": "{items} i {last}",
+  "none": "cap",
+  "intro_white": "Tu jugues amb blanques i comences; jo amb negres. Digues una jugada com de i a - e2 a e4 - o la peça i on va: cavall a f3. Jugues en un tauler de veritat? Doncs mou les meves peces com jo digui.",
+  "intro_black": "Tu jugues amb negres; jo amb blanques i començo. Digues una jugada com de i a - e7 a e5 - o la peça i on va: cavall a f6. Jugues en un tauler de veritat? Doncs mou les meves peces com jo digui.",
+  "your_turn": "La teva jugada.",
+  "your_turn_check": "La teva jugada - estàs en escac.",
+  "you_move": "Mous {piece} de {frm} a {to}.",
+  "you_move_take": "Mous {piece} de {frm} a {to} i menges {taken}.",
+  "i_move": "Moc {piece} de {frm} a {to}.",
+  "i_move_take": "Moc {piece} de {frm} a {to} i menjo {taken}.",
+  "you_castle": "Fas l'enroc {side}.",
+  "i_castle": "Faig l'enroc {side}: el rei de {kfrm} a {kto}, i la torre de {rfrm} a {rto}.",
+  "en_passant": "En passant - treu el peó de {sq}.",
+  "promoted": "El peó es converteix en {piece}.",
+  "check": "Escac!",
+  "mate_you_win": "Escac i mat - guanyes tu! Ben jugat! Digues joc nou per una altra.",
+  "mate_i_win": "Escac i mat - guanyo jo. Bona partida! Digues joc nou per una altra.",
+  "stalemate": "Ofegat - són taules.",
+  "draw_fifty": "Cinquanta jugades sense menjar ni moure un peó - són taules.",
+  "draw_repeat": "La mateixa posició per tercera vegada - són taules.",
+  "draw_material": "Cap dels dos pot fer mat ja - són taules.",
+  "resigned": "Et rendeixes - guanyo jo. Bona partida! Digues joc nou per una altra.",
+  "status": "Tu tens {you} peces, jo en tinc {me}.",
+  "say_move": "Digues una jugada com de i a, per exemple e2 a e4, o la peça i la casella: cavall a f3.",
+  "no_piece": "No tens cap peça a {sq}.",
+  "illegal": "{piece} de {frm} no pot anar a {to}.",
+  "illegal_check": "Aquesta no - el teu rei quedaria en escac.",
+  "which": "Quina: {options}?",
+  "from_sq": "{piece} de {sq}",
+  "where_to": "{piece} de {frm} pot anar a {squares}. On?",
+  "cannot_go": "{piece} de {frm} no es pot moure.",
+  "none_to": "Cap de les teves peces pot anar a {to}.",
+  "piece_cannot": "{piece} no pot anar a {to}.",
+  "which_castle": "Enroc curt o llarg?",
+  "cannot_castle": "Ara no pots enrocar.",
+  "hint_move": "Prova {piece} de {frm} a {to}.",
+  "undone": "He retirat la teva última jugada i la meva.",
+  "nothing_to_undo": "No hi ha res a desfer.",
+  "help": "Digues una jugada com de i a - e2 a e4 - o la peça i la casella: cavall a f3, enroc curt. Digues desfés per retirar una jugada, demana una pista, pregunta quina ha estat la meva jugada o quantes peces tenim, o digues em rendeixo.",
+  "list_or": "{items} o {last}"
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "La teva jugada",
+  "check": "Escac!",
+  "won": "Has guanyat!",
+  "lost": "L'Emkay ha guanyat",
+  "draw": "Taules"
+ },
+ "store": {
+  "name": "Escacs",
+  "description": "Escacs contra l'Emkay amb la veu. Digues una jugada com de i a - \"e2 a e4\" - o la peça i la casella: \"cavall a f3\", \"enroc curt\". Fàcil, normal o difícil, blanques o negres. Juga a la pantalla o al teu tauler - mou les peces de l'Emkay com digui. Digues \"juga a escacs\".",
+  "examples": [
+   "juga a escacs",
+   "e2 a e4",
+   "cavall a f3",
+   "enroc curt",
+   "quina ha estat la teva jugada",
+   "dona'm una pista",
+   "desfés",
+   "juga a escacs amb negres",
+   "mostra les regles"
+  ]
+ },
+ "cp": {
+  "title": "Escacs",
+  "game": "La partida",
+  "none": "No hi ha cap partida desada – digues juga per començar-ne una.",
+  "playing": "La partida està en curs.",
+  "play": "Juga al dispositiu",
+  "started": "Comença al dispositiu.",
+  "reset": "Torna a començar",
+  "was_reset": "La partida desada s'ha esborrat.",
+  "confirm_reset": "Esborrar la partida desada?",
+  "stop": "Para la partida",
+  "settings": "Configuració",
+  "pictures": "Mostra imatges",
+  "layout": "Orientació de la pantalla",
+  "layout_auto": "Segons la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horitzontal",
+  "pieces": "Peces (tu – Emkay)",
+  "colour": "Jugues amb"
+ },
+ "cp_colour": {
+  "label": "Jugues amb",
+  "white": "Blanques",
+  "black": "Negres"
+ }
+}

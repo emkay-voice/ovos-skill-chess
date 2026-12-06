@@ -1,0 +1,245 @@
+{
+ "lang": "pt",
+ "title": "Xadrez",
+ "names": [
+  "xadrez",
+  "o xadrez",
+  "uma partida de xadrez"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para crianças"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "colours": {
+  "white": [
+   "com as brancas",
+   "de brancas",
+   "brancas"
+  ],
+  "black": [
+   "com as pretas",
+   "de pretas",
+   "pretas"
+  ]
+ },
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que digo",
+  "o que faço"
+ ],
+ "status_q": [
+  "quantas peças",
+  "resultado",
+  "como estou",
+  "situação"
+ ],
+ "repeat": [
+  "repete",
+  "diz outra vez",
+  "o que fizeste",
+  "qual foi a tua jogada",
+  "a tua jogada"
+ ],
+ "hint": [
+  "uma dica",
+  "dá-me uma dica",
+  "ajuda-me",
+  "o que mexo",
+  "sugere uma jogada",
+  "dica"
+ ],
+ "undo": [
+  "desfazer",
+  "volta atrás",
+  "anular a jogada"
+ ],
+ "resign": [
+  "desisto",
+  "desistir",
+  "abandono"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "para o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do início",
+  "novo jogo"
+ ],
+ "rules_q": [
+  "mostra as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Tu jogas com as brancas e começas - ou com as pretas, se pedires. Diz uma jogada como de e para - e2 para e4 - ou a peça e para onde vai: cavalo para f3.",
+  "Cada peça mexe-se à sua maneira: o rei uma casa em qualquer direção, a dama o que quiser em qualquer linha, a torre a direito, o bispo na diagonal, o cavalo em L, o peão uma casa para a frente (duas da casa inicial), e come na diagonal.",
+  "Roque: diz roque pequeno ou roque grande. O rei anda duas casas em direção à torre, e a torre salta por cima dele - não em xeque, nem passando por uma casa atacada.",
+  "En passant: um peão que anda duas casas pode ser comido como se tivesse andado uma. Um peão na última fila passa a dama - ou diz que peça.",
+  "Xeque quer dizer que o rei está atacado: tem de ser salvo de imediato. Xeque-mate ganha. Afogado, três vezes a mesma posição, cinquenta lances sem comer nem mexer um peão, ou peças a menos para dar mate: empate.",
+  "Num tabuleiro a sério: mexe as peças da Emkay como ela disser. Diz desfazer para voltar uma jogada atrás, ou pede uma dica."
+ ],
+ "castle": [
+  "roque",
+  "rocar"
+ ],
+ "castle_short": [
+  "roque pequeno",
+  "roque curto",
+  "roque do lado do rei"
+ ],
+ "castle_long": [
+  "roque grande",
+  "roque longo",
+  "roque do lado da dama"
+ ],
+ "pieces": {
+  "k": [
+   "rei"
+  ],
+  "q": [
+   "dama",
+   "rainha"
+  ],
+  "r": [
+   "torre"
+  ],
+  "b": [
+   "bispo"
+  ],
+  "n": [
+   "cavalo"
+  ],
+  "p": [
+   "peão",
+   "peao"
+  ]
+ },
+ "piece_name": {
+  "k": "o rei",
+  "q": "a dama",
+  "r": "a torre",
+  "b": "o bispo",
+  "n": "o cavalo",
+  "p": "o peão"
+ },
+ "promo_name": {
+  "q": "uma dama",
+  "r": "uma torre",
+  "b": "um bispo",
+  "n": "um cavalo"
+ },
+ "castle_side": {
+  "short": "pequeno",
+  "long": "grande"
+ },
+ "spoken": [],
+ "say": {
+  "intro": "Bem-vindo ao Xadrez!",
+  "welcome_back": "Bem-vindo de volta ao Xadrez.",
+  "bye": "O jogo está guardado. Diz jogar xadrez para continuar.",
+  "list": "{items} e {last}",
+  "none": "nenhuma",
+  "intro_white": "Tu jogas com as brancas e começas; eu com as pretas. Diz uma jogada como de e para - e2 para e4 - ou a peça e para onde vai: cavalo para f3. Estás a jogar num tabuleiro a sério? Então mexe as minhas peças como eu disser.",
+  "intro_black": "Tu jogas com as pretas; eu com as brancas e começo. Diz uma jogada como de e para - e7 para e5 - ou a peça e para onde vai: cavalo para f6. Estás a jogar num tabuleiro a sério? Então mexe as minhas peças como eu disser.",
+  "your_turn": "A tua jogada.",
+  "your_turn_check": "A tua jogada - estás em xeque.",
+  "you_move": "Mexes {piece} de {frm} para {to}.",
+  "you_move_take": "Mexes {piece} de {frm} para {to} e comes {taken}.",
+  "i_move": "Mexo {piece} de {frm} para {to}.",
+  "i_move_take": "Mexo {piece} de {frm} para {to} e como {taken}.",
+  "you_castle": "Fazes o roque {side}.",
+  "i_castle": "Faço o roque {side}: o rei de {kfrm} para {kto}, e a torre de {rfrm} para {rto}.",
+  "en_passant": "En passant - tira o peão de {sq}.",
+  "promoted": "O peão passa a {piece}.",
+  "check": "Xeque!",
+  "mate_you_win": "Xeque-mate - ganhas tu! Muito bem jogado! Diz novo jogo para outro.",
+  "mate_i_win": "Xeque-mate - ganho eu. Bom jogo! Diz novo jogo para outro.",
+  "stalemate": "Afogado - é empate.",
+  "draw_fifty": "Cinquenta lances sem comer nem mexer um peão - é empate.",
+  "draw_repeat": "A mesma posição pela terceira vez - é empate.",
+  "draw_material": "Nenhum de nós consegue já dar mate - é empate.",
+  "resigned": "Desistes - ganho eu. Bom jogo! Diz novo jogo para outro.",
+  "status": "Tu tens {you} peças, eu tenho {me}.",
+  "say_move": "Diz uma jogada como de e para, por exemplo e2 para e4, ou a peça e a casa: cavalo para f3.",
+  "no_piece": "Não há nenhuma peça tua em {sq}.",
+  "illegal": "{piece} de {frm} não pode ir para {to}.",
+  "illegal_check": "Essa não - o teu rei ficava em xeque.",
+  "which": "Qual: {options}?",
+  "from_sq": "{piece} de {sq}",
+  "where_to": "{piece} de {frm} pode ir para {squares}. Para onde?",
+  "cannot_go": "{piece} de {frm} não se pode mexer.",
+  "none_to": "Nenhuma das tuas peças pode ir para {to}.",
+  "piece_cannot": "{piece} não pode ir para {to}.",
+  "which_castle": "Roque pequeno ou grande?",
+  "cannot_castle": "Agora não podes rocar.",
+  "hint_move": "Experimenta {piece} de {frm} para {to}.",
+  "undone": "Voltei atrás a tua última jogada e a minha.",
+  "nothing_to_undo": "Não há nada para desfazer.",
+  "help": "Diz uma jogada como de e para - e2 para e4 - ou a peça e a casa: cavalo para f3, roque pequeno. Diz desfazer para voltar uma jogada atrás, pede uma dica, pergunta qual foi a minha jogada ou quantas peças temos, ou diz desisto.",
+  "list_or": "{items} ou {last}"
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "A tua jogada",
+  "check": "Xeque!",
+  "won": "Ganhaste!",
+  "lost": "A Emkay ganhou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Xadrez",
+  "description": "Xadrez contra a Emkay com a voz. Diz uma jogada como de e para - \"e2 para e4\" - ou a peça e a casa: \"cavalo para f3\", \"roque pequeno\". Fácil, normal ou difícil, brancas ou pretas. Joga no ecrã ou no teu próprio tabuleiro - mexe as peças da Emkay como ela disser. Diz \"jogar xadrez\".",
+  "examples": [
+   "jogar xadrez",
+   "e2 para e4",
+   "cavalo para f3",
+   "roque pequeno",
+   "qual foi a tua jogada",
+   "dá-me uma dica",
+   "desfazer",
+   "jogar xadrez com as pretas",
+   "mostra as regras"
+  ]
+ },
+ "cp": {
+  "title": "Xadrez",
+  "game": "O jogo",
+  "none": "Nenhum jogo guardado – diz jogar para começar um.",
+  "playing": "O jogo está a decorrer.",
+  "play": "Jogar no dispositivo",
+  "started": "Começa no dispositivo.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo guardado foi apagado.",
+  "confirm_reset": "Apagar o jogo guardado?",
+  "stop": "Parar o jogo",
+  "settings": "Definições",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação do ecrã",
+  "layout_auto": "Como o ecrã está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "pieces": "Peças (tu – Emkay)",
+  "colour": "Jogas com"
+ },
+ "cp_colour": {
+  "label": "Jogas com",
+  "white": "Brancas",
+  "black": "Pretas"
+ }
+}

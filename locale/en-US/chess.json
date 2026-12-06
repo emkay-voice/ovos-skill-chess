@@ -1,0 +1,309 @@
+{
+ "lang": "en",
+ "title": "Chess",
+ "names": [
+  "chess",
+  "a game of chess",
+  "the chess game"
+ ],
+ "levels": {
+  "easy": [
+   "easy",
+   "an easy",
+   "for kids"
+  ],
+  "hard": [
+   "hard",
+   "difficult",
+   "a hard"
+  ]
+ },
+ "colours": {
+  "white": [
+   "as white",
+   "with white",
+   "white"
+  ],
+  "black": [
+   "as black",
+   "with black",
+   "black"
+  ]
+ },
+ "help": [
+  "help",
+  "how do i play",
+  "what do i say",
+  "what do i do"
+ ],
+ "status_q": [
+  "how many pieces",
+  "score",
+  "how am i doing",
+  "status"
+ ],
+ "repeat": [
+  "repeat",
+  "say that again",
+  "what did you do",
+  "what was your move",
+  "your move"
+ ],
+ "hint": [
+  "hint",
+  "a hint",
+  "help me move",
+  "what should i move",
+  "what should i do",
+  "suggest a move"
+ ],
+ "undo": [
+  "undo",
+  "take back",
+  "take that back",
+  "go back",
+  "regret"
+ ],
+ "resign": [
+  "i resign",
+  "i give up",
+  "resign"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game"
+ ],
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_heading": "Rules",
+ "rules_page": [
+  "You play white and begin, or black if you ask for it. Say a move as from and to - e2 to e4 - or the piece and where it goes: knight to f3.",
+  "Each piece moves its own way: the king one square any way, the queen as far as she likes in any line, the rook straight, the bishop on the diagonal, the knight in an L, the pawn one square forward (two from its first square) and it takes on the diagonal.",
+  "Castling: say castle short or castle long. The king moves two squares toward the rook, and the rook jumps over it - not while in check, nor through an attacked square.",
+  "En passant: a pawn that moves two squares can be taken as if it had moved one. A pawn on the last row becomes a queen - or say which piece.",
+  "Check means the king is attacked: it must be saved at once. Checkmate wins. Stalemate, three times the same position, fifty moves without a capture or pawn move, or too few pieces to mate: a draw.",
+  "On a real board: move Emkay's pieces as it says. Say undo to take back a move, or ask for a hint."
+ ],
+ "castle": [
+  "castle",
+  "castling"
+ ],
+ "castle_short": [
+  "castle short",
+  "short castle",
+  "castle king side",
+  "castle kingside",
+  "short castling"
+ ],
+ "castle_long": [
+  "castle long",
+  "long castle",
+  "castle queen side",
+  "castle queenside",
+  "long castling"
+ ],
+ "pieces": {
+  "k": [
+   "king"
+  ],
+  "q": [
+   "queen"
+  ],
+  "r": [
+   "rook",
+   "castle piece",
+   "tower"
+  ],
+  "b": [
+   "bishop"
+  ],
+  "n": [
+   "knight",
+   "night",
+   "horse"
+  ],
+  "p": [
+   "pawn",
+   "porn",
+   "pond"
+  ]
+ },
+ "piece_name": {
+  "k": "the king",
+  "q": "the queen",
+  "r": "the rook",
+  "b": "the bishop",
+  "n": "the knight",
+  "p": "the pawn"
+ },
+ "promo_name": {
+  "q": "a queen",
+  "r": "a rook",
+  "b": "a bishop",
+  "n": "a knight"
+ },
+ "castle_side": {
+  "short": "short",
+  "long": "long"
+ },
+ "spoken": [
+  [
+   "bee",
+   "b"
+  ],
+  [
+   "be",
+   "b"
+  ],
+  [
+   "see",
+   "c"
+  ],
+  [
+   "sea",
+   "c"
+  ],
+  [
+   "dee",
+   "d"
+  ],
+  [
+   "gee",
+   "g"
+  ],
+  [
+   "aitch",
+   "h"
+  ],
+  [
+   "eight",
+   "8"
+  ],
+  [
+   "ate",
+   "8"
+  ],
+  [
+   "for",
+   "4"
+  ],
+  [
+   "too",
+   "2"
+  ],
+  [
+   "won",
+   "1"
+  ],
+  [
+   "fore",
+   "4"
+  ]
+ ],
+ "say": {
+  "intro": "Welcome to Chess!",
+  "welcome_back": "Welcome back to Chess.",
+  "bye": "The game is saved. Say play chess to go on.",
+  "list": "{items} and {last}",
+  "none": "none",
+  "intro_white": "You play white and begin; I play black. Say a move as from and to - e2 to e4 - or the piece and where it goes: knight to f3. Playing on a real board? Then move my pieces as I say.",
+  "intro_black": "You play black; I play white and begin. Say a move as from and to - e7 to e5 - or the piece and where it goes: knight to f6. Playing on a real board? Then move my pieces as I say.",
+  "your_turn": "Your move.",
+  "your_turn_check": "Your move - you are in check.",
+  "you_move": "You move {piece} from {frm} to {to}.",
+  "you_move_take": "You move {piece} from {frm} to {to} and take {taken}.",
+  "i_move": "I move {piece} from {frm} to {to}.",
+  "i_move_take": "I move {piece} from {frm} to {to} and take {taken}.",
+  "you_castle": "You castle {side}.",
+  "i_castle": "I castle {side}: the king from {kfrm} to {kto}, and the rook from {rfrm} to {rto}.",
+  "en_passant": "En passant - take away the pawn on {sq}.",
+  "promoted": "The pawn becomes {piece}.",
+  "check": "Check!",
+  "mate_you_win": "Checkmate - you win! Well played! Say new game for another.",
+  "mate_i_win": "Checkmate - I win. Good game! Say new game for another.",
+  "stalemate": "Stalemate - it is a draw.",
+  "draw_fifty": "Fifty moves without a capture or a pawn move - it is a draw.",
+  "draw_repeat": "The same position for the third time - it is a draw.",
+  "draw_material": "Neither of us can checkmate any more - it is a draw.",
+  "resigned": "You resign - I win. Good game! Say new game for another.",
+  "status": "You have {you} pieces, I have {me}.",
+  "say_move": "Say a move as from and to, for example e2 to e4, or the piece and the square: knight to f3.",
+  "no_piece": "There is no piece of yours on {sq}.",
+  "illegal": "{piece} on {frm} cannot go to {to}.",
+  "illegal_check": "Not that one - it would leave your king in check.",
+  "which": "Which one: {options}?",
+  "from_sq": "{piece} from {sq}",
+  "where_to": "{piece} on {frm} can go to {squares}. Where to?",
+  "cannot_go": "{piece} on {frm} cannot move.",
+  "none_to": "None of your pieces can go to {to}.",
+  "piece_cannot": "{piece} cannot go to {to}.",
+  "which_castle": "Castle short or long?",
+  "cannot_castle": "You cannot castle now.",
+  "hint_move": "Try {piece} from {frm} to {to}.",
+  "undone": "I took back your last move and mine.",
+  "nothing_to_undo": "There is nothing to take back.",
+  "help": "Say a move as from and to - e2 to e4 - or the piece and the square: knight to f3, castle short. Say undo to take a move back, ask for a hint, what my move was or how many pieces we have, or say I resign.",
+  "list_or": "{items} or {last}"
+ },
+ "panel": {
+  "you": "You",
+  "emkay": "Emkay",
+  "your_turn": "Your move",
+  "check": "Check!",
+  "won": "You won!",
+  "lost": "Emkay won",
+  "draw": "Draw"
+ },
+ "store": {
+  "name": "Chess",
+  "description": "Chess against Emkay, by voice. Say a move as from and to - \"e2 to e4\" - or the piece and the square: \"knight to f3\", \"castle short\". Easy, normal or hard, white or black. Play on the screen or on your own board - move Emkay's pieces as it says. Say \"play chess\".",
+  "examples": [
+   "play chess",
+   "e2 to e4",
+   "knight to f3",
+   "castle short",
+   "what was your move",
+   "give me a hint",
+   "undo",
+   "play chess as black",
+   "show the rules"
+  ]
+ },
+ "cp": {
+  "title": "Chess",
+  "game": "The game",
+  "none": "No saved game – say play to start one.",
+  "playing": "The game is on now.",
+  "play": "Play on the device",
+  "started": "It starts on the device.",
+  "reset": "Start over",
+  "was_reset": "The saved game is gone.",
+  "confirm_reset": "Throw away the saved game?",
+  "stop": "Stop the game",
+  "settings": "Settings",
+  "pictures": "Show pictures",
+  "layout": "Screen layout",
+  "layout_auto": "As the screen stands",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Landscape",
+  "pieces": "Pieces (you – Emkay)",
+  "colour": "You play"
+ },
+ "cp_colour": {
+  "label": "You play",
+  "white": "White",
+  "black": "Black"
+ }
+}

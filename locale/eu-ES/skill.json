@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pip_spec": "ovos-skill-chess",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Xakea",
+  "description": "Xakea Emkayren aurka ahotsez. Esan mugimendu bat nondik eta nora - \"e2tik e4ra\" - edo pieza eta laukia: \"zalduna f3ra\", \"enroke laburra\". Erraza, normala edo zaila, zuriak edo beltzak. Jokatu pantailan edo zure taulan - mugitu Emkayren piezak berak esan bezala. Esan \"jokatu xakea\".",
+  "examples": [
+    "jokatu xakea",
+    "e2tik e4ra",
+    "zalduna f3ra",
+    "enroke laburra",
+    "zein izan da zure mugimendua",
+    "eman aholku bat",
+    "desegin",
+    "jokatu xakea beltzekin",
+    "erakutsi arauak"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png"
+}

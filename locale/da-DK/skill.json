@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pip_spec": "ovos-skill-chess",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Skak",
+  "description": "Skak mod Emkay med stemmen. Sig et træk som fra og til - \"e2 til e4\" - eller brikken og feltet: \"springer til f3\", \"rokade kort\". Let, normal eller svær, hvid eller sort. Spil på skærmen eller på dit eget bræt - flyt Emkays brikker, som den siger. Sig \"spil skak\".",
+  "examples": [
+    "spil skak",
+    "e2 til e4",
+    "springer til f3",
+    "rokade kort",
+    "hvad var dit træk",
+    "giv mig et tip",
+    "fortryd",
+    "spil skak som sort",
+    "vis reglerne"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png"
+}

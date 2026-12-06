@@ -1,0 +1,245 @@
+{
+ "lang": "fr",
+ "title": "Échecs",
+ "names": [
+  "échecs",
+  "les échecs",
+  "une partie d'échecs",
+  "jeu d'échecs"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "pour les enfants"
+  ],
+  "hard": [
+   "difficile",
+   "dur"
+  ]
+ },
+ "colours": {
+  "white": [
+   "avec les blancs",
+   "en blanc",
+   "blancs"
+  ],
+  "black": [
+   "avec les noirs",
+   "en noir",
+   "noirs"
+  ]
+ },
+ "help": [
+  "aide",
+  "comment on joue",
+  "qu'est-ce que je dis",
+  "qu'est-ce que je dois faire"
+ ],
+ "status_q": [
+  "combien de pièces",
+  "le score",
+  "où j'en suis",
+  "statut"
+ ],
+ "repeat": [
+  "répète",
+  "redis-le",
+  "qu'est-ce que tu as fait",
+  "quel était ton coup",
+  "ton coup"
+ ],
+ "hint": [
+  "un indice",
+  "donne-moi un indice",
+  "aide-moi",
+  "qu'est-ce que je joue",
+  "propose un coup",
+  "indice"
+ ],
+ "undo": [
+  "annule",
+  "reprends",
+  "reprendre le coup",
+  "retour"
+ ],
+ "resign": [
+  "j'abandonne",
+  "abandonner"
+ ],
+ "quit": [
+  "arrête de jouer",
+  "quitte le jeu",
+  "je veux arrêter",
+  "mets le jeu en pause",
+  "arrête le jeu"
+ ],
+ "restart": [
+  "recommence",
+  "depuis le début",
+  "nouvelle partie"
+ ],
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles",
+  "règles"
+ ],
+ "rules_heading": "Règles",
+ "rules_page": [
+  "Tu joues les blancs et tu commences - ou les noirs, si tu le demandes. Dis un coup comme de et à - e2 en e4 - ou la pièce et où elle va : cavalier en f3.",
+  "Chaque pièce bouge à sa façon : le roi d'une case dans tous les sens, la dame aussi loin qu'elle veut dans toutes les lignes, la tour tout droit, le fou en diagonale, le cavalier en L, le pion d'une case en avant (deux depuis sa case de départ), et il prend en diagonale.",
+  "Roque : dis petit roque ou grand roque. Le roi va de deux cases vers la tour, et la tour saute par-dessus - pas en échec, ni à travers une case attaquée.",
+  "En passant : un pion qui avance de deux cases peut être pris comme s'il n'avait avancé que d'une. Un pion sur la dernière rangée devient une dame - ou dis quelle pièce.",
+  "Échec veut dire que le roi est attaqué : il faut le sauver tout de suite. Échec et mat gagne. Pat, trois fois la même position, cinquante coups sans prise ni coup de pion, ou trop peu de pièces pour mater : nulle.",
+  "Sur un vrai échiquier : déplace les pièces d'Emkay comme il le dit. Dis annule pour reprendre un coup, ou demande un indice."
+ ],
+ "castle": [
+  "roque",
+  "roquer"
+ ],
+ "castle_short": [
+  "petit roque",
+  "roque côté roi",
+  "roque court"
+ ],
+ "castle_long": [
+  "grand roque",
+  "roque côté dame",
+  "roque long"
+ ],
+ "pieces": {
+  "k": [
+   "roi"
+  ],
+  "q": [
+   "dame",
+   "reine"
+  ],
+  "r": [
+   "tour"
+  ],
+  "b": [
+   "fou"
+  ],
+  "n": [
+   "cavalier",
+   "cheval"
+  ],
+  "p": [
+   "pion"
+  ]
+ },
+ "piece_name": {
+  "k": "le roi",
+  "q": "la dame",
+  "r": "la tour",
+  "b": "le fou",
+  "n": "le cavalier",
+  "p": "le pion"
+ },
+ "promo_name": {
+  "q": "une dame",
+  "r": "une tour",
+  "b": "un fou",
+  "n": "un cavalier"
+ },
+ "castle_side": {
+  "short": "petit roque",
+  "long": "grand roque"
+ },
+ "spoken": [],
+ "say": {
+  "intro": "Bienvenue aux échecs !",
+  "welcome_back": "Bon retour aux échecs.",
+  "bye": "La partie est sauvegardée. Dis joue aux échecs pour continuer.",
+  "list": "{items} et {last}",
+  "none": "aucune",
+  "intro_white": "Tu joues les blancs et tu commences ; je joue les noirs. Dis un coup comme de et à - e2 en e4 - ou la pièce et où elle va : cavalier en f3. Tu joues sur un vrai échiquier ? Alors déplace mes pièces comme je le dis.",
+  "intro_black": "Tu joues les noirs ; je joue les blancs et je commence. Dis un coup comme de et à - e7 en e5 - ou la pièce et où elle va : cavalier en f6. Tu joues sur un vrai échiquier ? Alors déplace mes pièces comme je le dis.",
+  "your_turn": "À toi.",
+  "your_turn_check": "À toi - tu es en échec.",
+  "you_move": "Tu joues {piece} de {frm} en {to}.",
+  "you_move_take": "Tu joues {piece} de {frm} en {to} et tu prends {taken}.",
+  "i_move": "Je joue {piece} de {frm} en {to}.",
+  "i_move_take": "Je joue {piece} de {frm} en {to} et je prends {taken}.",
+  "you_castle": "Tu fais le {side}.",
+  "i_castle": "Je fais le {side} : le roi de {kfrm} en {kto}, et la tour de {rfrm} en {rto}.",
+  "en_passant": "En passant - enlève le pion en {sq}.",
+  "promoted": "Le pion devient {piece}.",
+  "check": "Échec !",
+  "mate_you_win": "Échec et mat - tu gagnes ! Bien joué ! Dis nouvelle partie pour en refaire une.",
+  "mate_i_win": "Échec et mat - je gagne. Belle partie ! Dis nouvelle partie pour en refaire une.",
+  "stalemate": "Pat - c'est nulle.",
+  "draw_fifty": "Cinquante coups sans prise ni coup de pion - c'est nulle.",
+  "draw_repeat": "La même position pour la troisième fois - c'est nulle.",
+  "draw_material": "Aucun de nous ne peut plus mater - c'est nulle.",
+  "resigned": "Tu abandonnes - je gagne. Belle partie ! Dis nouvelle partie pour en refaire une.",
+  "status": "Tu as {you} pièces, j'en ai {me}.",
+  "say_move": "Dis un coup comme de et à, par exemple e2 en e4, ou la pièce et la case : cavalier en f3.",
+  "no_piece": "Il n'y a pas de pièce à toi en {sq}.",
+  "illegal": "{piece} en {frm} ne peut pas aller en {to}.",
+  "illegal_check": "Pas celui-là - ton roi serait en échec.",
+  "which": "Laquelle : {options} ?",
+  "from_sq": "{piece} de {sq}",
+  "where_to": "{piece} en {frm} peut aller en {squares}. Où ?",
+  "cannot_go": "{piece} en {frm} ne peut pas bouger.",
+  "none_to": "Aucune de tes pièces ne peut aller en {to}.",
+  "piece_cannot": "{piece} ne peut pas aller en {to}.",
+  "which_castle": "Petit roque ou grand roque ?",
+  "cannot_castle": "Tu ne peux pas roquer maintenant.",
+  "hint_move": "Essaie {piece} de {frm} en {to}.",
+  "undone": "J'ai repris ton dernier coup et le mien.",
+  "nothing_to_undo": "Il n'y a rien à reprendre.",
+  "help": "Dis un coup comme de et à - e2 en e4 - ou la pièce et la case : cavalier en f3, petit roque. Dis annule pour reprendre un coup, demande un indice, quel était mon coup ou combien de pièces on a, ou dis j'abandonne.",
+  "list_or": "{items} ou {last}"
+ },
+ "panel": {
+  "you": "Toi",
+  "emkay": "Emkay",
+  "your_turn": "À toi",
+  "check": "Échec !",
+  "won": "Tu as gagné !",
+  "lost": "Emkay a gagné",
+  "draw": "Nulle"
+ },
+ "store": {
+  "name": "Échecs",
+  "description": "Les échecs contre Emkay, à la voix. Dis un coup comme de et à - \"e2 en e4\" - ou la pièce et la case : \"cavalier en f3\", \"petit roque\". Facile, normal ou difficile, blancs ou noirs. Joue à l'écran ou sur ton propre échiquier - déplace les pièces d'Emkay comme il le dit. Dis \"joue aux échecs\".",
+  "examples": [
+   "joue aux échecs",
+   "e2 en e4",
+   "cavalier en f3",
+   "petit roque",
+   "quel était ton coup",
+   "donne-moi un indice",
+   "annule",
+   "joue aux échecs avec les noirs",
+   "montre les règles"
+  ]
+ },
+ "cp": {
+  "title": "Échecs",
+  "game": "La partie",
+  "none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+  "playing": "La partie est en cours.",
+  "play": "Jouer sur l'appareil",
+  "started": "Elle démarre sur l'appareil.",
+  "reset": "Recommencer",
+  "was_reset": "La partie sauvegardée est supprimée.",
+  "confirm_reset": "Supprimer la partie sauvegardée ?",
+  "stop": "Arrêter la partie",
+  "settings": "Réglages",
+  "pictures": "Afficher les images",
+  "layout": "Orientation de l'écran",
+  "layout_auto": "Comme l'écran est posé",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Paysage",
+  "pieces": "Pièces (toi – Emkay)",
+  "colour": "Tu joues"
+ },
+ "cp_colour": {
+  "label": "Tu joues",
+  "white": "Les blancs",
+  "black": "Les noirs"
+ }
+}

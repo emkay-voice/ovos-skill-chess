@@ -1,0 +1,246 @@
+{
+ "lang": "es",
+ "title": "Ajedrez",
+ "names": [
+  "ajedrez",
+  "el ajedrez",
+  "una partida de ajedrez"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para niños"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "colours": {
+  "white": [
+   "con blancas",
+   "con las blancas",
+   "blancas"
+  ],
+  "black": [
+   "con negras",
+   "con las negras",
+   "negras"
+  ]
+ },
+ "help": [
+  "ayuda",
+  "cómo se juega",
+  "qué tengo que decir",
+  "qué tengo que hacer"
+ ],
+ "status_q": [
+  "cuántas piezas",
+  "marcador",
+  "cómo voy",
+  "estado"
+ ],
+ "repeat": [
+  "repite",
+  "dilo otra vez",
+  "qué has hecho",
+  "cuál fue tu jugada",
+  "tu jugada"
+ ],
+ "hint": [
+  "una pista",
+  "dame una pista",
+  "ayúdame",
+  "qué muevo",
+  "sugiere una jugada",
+  "pista"
+ ],
+ "undo": [
+  "deshacer",
+  "deshaz",
+  "atrás",
+  "retira la jugada"
+ ],
+ "resign": [
+  "me rindo",
+  "abandono",
+  "rendirse"
+ ],
+ "quit": [
+  "deja de jugar",
+  "sal del juego",
+  "quiero parar",
+  "pausa el juego",
+  "para el juego"
+ ],
+ "restart": [
+  "empieza de nuevo",
+  "desde el principio",
+  "juego nuevo"
+ ],
+ "rules_q": [
+  "enseña las reglas",
+  "cuáles son las reglas",
+  "las reglas",
+  "reglas"
+ ],
+ "rules_heading": "Reglas",
+ "rules_page": [
+  "Tú juegas con blancas y empiezas - o con negras, si lo pides. Di una jugada como de y a - e2 a e4 - o la pieza y adónde va: caballo a f3.",
+  "Cada pieza mueve a su manera: el rey una casilla en cualquier dirección, la dama tan lejos como quiera en cualquier línea, la torre en recto, el alfil en diagonal, el caballo en L, el peón una casilla adelante (dos desde su casilla inicial), y come en diagonal.",
+  "Enroque: di enroque corto o enroque largo. El rey va dos casillas hacia la torre, y la torre salta por encima - no estando en jaque, ni pasando por una casilla atacada.",
+  "Al paso: un peón que avanza dos casillas puede ser comido como si hubiera avanzado una. Un peón en la última fila se convierte en dama - o di qué pieza.",
+  "Jaque significa que el rey está atacado: hay que salvarlo enseguida. El jaque mate gana. Ahogado, tres veces la misma posición, cincuenta jugadas sin comer ni mover un peón, o muy pocas piezas para dar mate: tablas.",
+  "En un tablero de verdad: mueve las piezas de Emkay como diga. Di deshacer para retirar una jugada, o pide una pista."
+ ],
+ "castle": [
+  "enroque",
+  "enrocar"
+ ],
+ "castle_short": [
+  "enroque corto",
+  "enroca corto",
+  "enroque del rey"
+ ],
+ "castle_long": [
+  "enroque largo",
+  "enroca largo",
+  "enroque de la dama"
+ ],
+ "pieces": {
+  "k": [
+   "rey"
+  ],
+  "q": [
+   "dama",
+   "reina"
+  ],
+  "r": [
+   "torre"
+  ],
+  "b": [
+   "alfil"
+  ],
+  "n": [
+   "caballo"
+  ],
+  "p": [
+   "peón",
+   "peon"
+  ]
+ },
+ "piece_name": {
+  "k": "el rey",
+  "q": "la dama",
+  "r": "la torre",
+  "b": "el alfil",
+  "n": "el caballo",
+  "p": "el peón"
+ },
+ "promo_name": {
+  "q": "una dama",
+  "r": "una torre",
+  "b": "un alfil",
+  "n": "un caballo"
+ },
+ "castle_side": {
+  "short": "corto",
+  "long": "largo"
+ },
+ "spoken": [],
+ "say": {
+  "intro": "¡Bienvenido al ajedrez!",
+  "welcome_back": "Bienvenido de nuevo al ajedrez.",
+  "bye": "La partida está guardada. Di juega al ajedrez para seguir.",
+  "list": "{items} y {last}",
+  "none": "ninguna",
+  "intro_white": "Tú juegas con blancas y empiezas; yo con negras. Di una jugada como de y a - e2 a e4 - o la pieza y adónde va: caballo a f3. ¿Juegas en un tablero de verdad? Entonces mueve mis piezas como yo diga.",
+  "intro_black": "Tú juegas con negras; yo con blancas y empiezo. Di una jugada como de y a - e7 a e5 - o la pieza y adónde va: caballo a f6. ¿Juegas en un tablero de verdad? Entonces mueve mis piezas como yo diga.",
+  "your_turn": "Tu jugada.",
+  "your_turn_check": "Tu jugada - estás en jaque.",
+  "you_move": "Mueves {piece} de {frm} a {to}.",
+  "you_move_take": "Mueves {piece} de {frm} a {to} y comes {taken}.",
+  "i_move": "Muevo {piece} de {frm} a {to}.",
+  "i_move_take": "Muevo {piece} de {frm} a {to} y como {taken}.",
+  "you_castle": "Haces el enroque {side}.",
+  "i_castle": "Hago el enroque {side}: el rey de {kfrm} a {kto}, y la torre de {rfrm} a {rto}.",
+  "en_passant": "Al paso - quita el peón de {sq}.",
+  "promoted": "El peón se convierte en {piece}.",
+  "check": "¡Jaque!",
+  "mate_you_win": "Jaque mate - ¡ganas tú! ¡Bien jugado! Di juego nuevo para otra.",
+  "mate_i_win": "Jaque mate - gano yo. ¡Buena partida! Di juego nuevo para otra.",
+  "stalemate": "Ahogado - son tablas.",
+  "draw_fifty": "Cincuenta jugadas sin comer ni mover un peón - son tablas.",
+  "draw_repeat": "La misma posición por tercera vez - son tablas.",
+  "draw_material": "Ninguno de los dos puede dar mate ya - son tablas.",
+  "resigned": "Te rindes - gano yo. ¡Buena partida! Di juego nuevo para otra.",
+  "status": "Tú tienes {you} piezas, yo tengo {me}.",
+  "say_move": "Di una jugada como de y a, por ejemplo e2 a e4, o la pieza y la casilla: caballo a f3.",
+  "no_piece": "No tienes ninguna pieza en {sq}.",
+  "illegal": "{piece} de {frm} no puede ir a {to}.",
+  "illegal_check": "Esa no - tu rey quedaría en jaque.",
+  "which": "¿Cuál: {options}?",
+  "from_sq": "{piece} de {sq}",
+  "where_to": "{piece} de {frm} puede ir a {squares}. ¿Adónde?",
+  "cannot_go": "{piece} de {frm} no puede mover.",
+  "none_to": "Ninguna de tus piezas puede ir a {to}.",
+  "piece_cannot": "{piece} no puede ir a {to}.",
+  "which_castle": "¿Enroque corto o largo?",
+  "cannot_castle": "Ahora no puedes enrocar.",
+  "hint_move": "Prueba {piece} de {frm} a {to}.",
+  "undone": "He retirado tu última jugada y la mía.",
+  "nothing_to_undo": "No hay nada que deshacer.",
+  "help": "Di una jugada como de y a - e2 a e4 - o la pieza y la casilla: caballo a f3, enroque corto. Di deshacer para retirar una jugada, pide una pista, pregunta cuál fue mi jugada o cuántas piezas tenemos, o di me rindo.",
+  "list_or": "{items} o {last}"
+ },
+ "panel": {
+  "you": "Tú",
+  "emkay": "Emkay",
+  "your_turn": "Tu jugada",
+  "check": "¡Jaque!",
+  "won": "¡Has ganado!",
+  "lost": "Emkay ha ganado",
+  "draw": "Tablas"
+ },
+ "store": {
+  "name": "Ajedrez",
+  "description": "Ajedrez contra Emkay con la voz. Di una jugada como de y a - \"e2 a e4\" - o la pieza y la casilla: \"caballo a f3\", \"enroque corto\". Fácil, normal o difícil, blancas o negras. Juega en la pantalla o en tu propio tablero - mueve las piezas de Emkay como diga. Di \"juega al ajedrez\".",
+  "examples": [
+   "juega al ajedrez",
+   "e2 a e4",
+   "caballo a f3",
+   "enroque corto",
+   "cuál fue tu jugada",
+   "dame una pista",
+   "deshacer",
+   "juega al ajedrez con negras",
+   "enseña las reglas"
+  ]
+ },
+ "cp": {
+  "title": "Ajedrez",
+  "game": "La partida",
+  "none": "No hay partida guardada – di juega para empezar una.",
+  "playing": "La partida está en curso.",
+  "play": "Jugar en el dispositivo",
+  "started": "Empieza en el dispositivo.",
+  "reset": "Empezar de nuevo",
+  "was_reset": "La partida guardada se ha borrado.",
+  "confirm_reset": "¿Borrar la partida guardada?",
+  "stop": "Parar la partida",
+  "settings": "Ajustes",
+  "pictures": "Mostrar imágenes",
+  "layout": "Orientación de la pantalla",
+  "layout_auto": "Según la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "pieces": "Piezas (tú – Emkay)",
+  "colour": "Juegas con"
+ },
+ "cp_colour": {
+  "label": "Juegas con",
+  "white": "Blancas",
+  "black": "Negras"
+ }
+}

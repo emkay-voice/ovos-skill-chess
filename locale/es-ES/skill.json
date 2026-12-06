@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pip_spec": "ovos-skill-chess",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Ajedrez",
+  "description": "Ajedrez contra Emkay con la voz. Di una jugada como de y a - \"e2 a e4\" - o la pieza y la casilla: \"caballo a f3\", \"enroque corto\". Fácil, normal o difícil, blancas o negras. Juega en la pantalla o en tu propio tablero - mueve las piezas de Emkay como diga. Di \"juega al ajedrez\".",
+  "examples": [
+    "juega al ajedrez",
+    "e2 a e4",
+    "caballo a f3",
+    "enroque corto",
+    "cuál fue tu jugada",
+    "dame una pista",
+    "deshacer",
+    "juega al ajedrez con negras",
+    "enseña las reglas"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png"
+}

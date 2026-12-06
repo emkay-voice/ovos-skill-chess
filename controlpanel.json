@@ -1,0 +1,116 @@
+{
+ "controlpanel": 1,
+ "id": "chess",
+ "title": "chess.title",
+ "group": "everyday",
+ "order": 76,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.chess.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "chess.intro"
+  },
+  {
+   "type": "text",
+   "text": "chess.rules"
+  },
+  {
+   "type": "status",
+   "heading": "chess.game",
+   "query": "ovos.chess.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "chess.none",
+     "when": "!saved"
+    },
+    {
+     "text": "chess.playing",
+     "when": "playing"
+    },
+    {
+     "label": "chess.pieces",
+     "value": "{pieces}",
+     "when": "saved"
+    },
+    {
+     "label": "chess.colour",
+     "value": "{colour}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "chess.play",
+     "send": "ovos.chess.start",
+     "done": "chess.started",
+     "when": "!playing"
+    },
+    {
+     "label": "chess.reset",
+     "send": "ovos.chess.reset",
+     "done": "chess.was_reset",
+     "when": "saved",
+     "confirm": "chess.confirm_reset"
+    },
+    {
+     "label": "chess.stop",
+     "send": "ovos.chess.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "chess.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "chess.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "layout",
+     "label": "chess.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "chess.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "chess.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "chess.layout_landscape"
+      }
+     ]
+    },
+    {
+     "name": "colour",
+     "label": "chess.colour_label",
+     "type": "select",
+     "default": "white",
+     "options": [
+      {
+       "value": "white",
+       "label": "chess.colour_white"
+      },
+      {
+       "value": "black",
+       "label": "chess.colour_black"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

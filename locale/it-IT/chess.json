@@ -1,0 +1,240 @@
+{
+ "lang": "it",
+ "title": "Scacchi",
+ "names": [
+  "scacchi",
+  "gli scacchi",
+  "una partita a scacchi"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "per bambini"
+  ],
+  "hard": [
+   "difficile"
+  ]
+ },
+ "colours": {
+  "white": [
+   "con il bianco",
+   "col bianco",
+   "bianco"
+  ],
+  "black": [
+   "con il nero",
+   "col nero",
+   "nero"
+  ]
+ },
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo dire",
+  "cosa devo fare"
+ ],
+ "status_q": [
+  "quanti pezzi",
+  "punteggio",
+  "come sto andando",
+  "stato"
+ ],
+ "repeat": [
+  "ripeti",
+  "dillo ancora",
+  "cosa hai fatto",
+  "qual era la tua mossa",
+  "la tua mossa"
+ ],
+ "hint": [
+  "un suggerimento",
+  "dammi un suggerimento",
+  "aiutami",
+  "cosa muovo",
+  "suggerisci una mossa",
+  "suggerimento"
+ ],
+ "undo": [
+  "annulla",
+  "indietro",
+  "riprendi la mossa"
+ ],
+ "resign": [
+  "abbandono",
+  "mi arrendo",
+  "abbandonare"
+ ],
+ "quit": [
+  "smetti di giocare",
+  "esci dal gioco",
+  "voglio smettere",
+  "metti in pausa il gioco",
+  "ferma il gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall'inizio",
+  "nuova partita"
+ ],
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_heading": "Regole",
+ "rules_page": [
+  "Tu giochi il bianco e cominci - o il nero, se lo chiedi. Di' una mossa come da e a - e2 a e4 - o il pezzo e dove va: cavallo in f3.",
+  "Ogni pezzo muove a modo suo: il re di una casa in ogni direzione, la donna quanto vuole in ogni linea, la torre dritto, l'alfiere in diagonale, il cavallo a L, il pedone di una casa avanti (due dalla casa di partenza), e cattura in diagonale.",
+  "Arrocco: di' arrocco corto o arrocco lungo. Il re va di due case verso la torre, e la torre gli salta sopra - non sotto scacco, né attraverso una casa attaccata.",
+  "En passant: un pedone che avanza di due case può essere catturato come se fosse avanzato di una. Un pedone sull'ultima riga diventa donna - o di' quale pezzo.",
+  "Scacco vuol dire che il re è attaccato: va salvato subito. Lo scacco matto vince. Stallo, tre volte la stessa posizione, cinquanta mosse senza catture né mosse di pedone, o troppo pochi pezzi per dare matto: patta.",
+  "Su una scacchiera vera: muovi i pezzi di Emkay come dice. Di' annulla per riprendere una mossa, o chiedi un suggerimento."
+ ],
+ "castle": [
+  "arrocco",
+  "arroccare"
+ ],
+ "castle_short": [
+  "arrocco corto",
+  "arrocca corto"
+ ],
+ "castle_long": [
+  "arrocco lungo",
+  "arrocca lungo"
+ ],
+ "pieces": {
+  "k": [
+   "re"
+  ],
+  "q": [
+   "donna",
+   "regina"
+  ],
+  "r": [
+   "torre"
+  ],
+  "b": [
+   "alfiere"
+  ],
+  "n": [
+   "cavallo"
+  ],
+  "p": [
+   "pedone"
+  ]
+ },
+ "piece_name": {
+  "k": "il re",
+  "q": "la donna",
+  "r": "la torre",
+  "b": "l'alfiere",
+  "n": "il cavallo",
+  "p": "il pedone"
+ },
+ "promo_name": {
+  "q": "una donna",
+  "r": "una torre",
+  "b": "un alfiere",
+  "n": "un cavallo"
+ },
+ "castle_side": {
+  "short": "corto",
+  "long": "lungo"
+ },
+ "spoken": [],
+ "say": {
+  "intro": "Benvenuto agli scacchi!",
+  "welcome_back": "Bentornato agli scacchi.",
+  "bye": "La partita è salvata. Di' gioca a scacchi per continuare.",
+  "list": "{items} e {last}",
+  "none": "nessuna",
+  "intro_white": "Tu giochi il bianco e cominci; io il nero. Di' una mossa come da e a - e2 a e4 - o il pezzo e dove va: cavallo in f3. Giochi su una scacchiera vera? Allora muovi i miei pezzi come dico io.",
+  "intro_black": "Tu giochi il nero; io il bianco e comincio. Di' una mossa come da e a - e7 a e5 - o il pezzo e dove va: cavallo in f6. Giochi su una scacchiera vera? Allora muovi i miei pezzi come dico io.",
+  "your_turn": "Tocca a te.",
+  "your_turn_check": "Tocca a te - sei sotto scacco.",
+  "you_move": "Muovi {piece} da {frm} a {to}.",
+  "you_move_take": "Muovi {piece} da {frm} a {to} e catturi {taken}.",
+  "i_move": "Muovo {piece} da {frm} a {to}.",
+  "i_move_take": "Muovo {piece} da {frm} a {to} e catturo {taken}.",
+  "you_castle": "Fai l'arrocco {side}.",
+  "i_castle": "Faccio l'arrocco {side}: il re da {kfrm} a {kto}, e la torre da {rfrm} a {rto}.",
+  "en_passant": "En passant - togli il pedone in {sq}.",
+  "promoted": "Il pedone diventa {piece}.",
+  "check": "Scacco!",
+  "mate_you_win": "Scacco matto - vinci tu! Ben giocato! Di' nuova partita per un'altra.",
+  "mate_i_win": "Scacco matto - vinco io. Bella partita! Di' nuova partita per un'altra.",
+  "stalemate": "Stallo - è patta.",
+  "draw_fifty": "Cinquanta mosse senza catture né mosse di pedone - è patta.",
+  "draw_repeat": "La stessa posizione per la terza volta - è patta.",
+  "draw_material": "Nessuno di noi può più dare matto - è patta.",
+  "resigned": "Abbandoni - vinco io. Bella partita! Di' nuova partita per un'altra.",
+  "status": "Tu hai {you} pezzi, io ne ho {me}.",
+  "say_move": "Di' una mossa come da e a, per esempio e2 a e4, o il pezzo e la casa: cavallo in f3.",
+  "no_piece": "In {sq} non c'è un tuo pezzo.",
+  "illegal": "{piece} in {frm} non può andare in {to}.",
+  "illegal_check": "Quella no - il tuo re resterebbe sotto scacco.",
+  "which": "Quale: {options}?",
+  "from_sq": "{piece} da {sq}",
+  "where_to": "{piece} in {frm} può andare in {squares}. Dove?",
+  "cannot_go": "{piece} in {frm} non può muovere.",
+  "none_to": "Nessuno dei tuoi pezzi può andare in {to}.",
+  "piece_cannot": "{piece} non può andare in {to}.",
+  "which_castle": "Arrocco corto o lungo?",
+  "cannot_castle": "Adesso non puoi arroccare.",
+  "hint_move": "Prova {piece} da {frm} a {to}.",
+  "undone": "Ho ripreso la tua ultima mossa e la mia.",
+  "nothing_to_undo": "Non c'è niente da riprendere.",
+  "help": "Di' una mossa come da e a - e2 a e4 - o il pezzo e la casa: cavallo in f3, arrocco corto. Di' annulla per riprendere una mossa, chiedi un suggerimento, qual era la mia mossa o quanti pezzi abbiamo, o di' abbandono.",
+  "list_or": "{items} o {last}"
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "Tocca a te",
+  "check": "Scacco!",
+  "won": "Hai vinto!",
+  "lost": "Emkay ha vinto",
+  "draw": "Patta"
+ },
+ "store": {
+  "name": "Scacchi",
+  "description": "Scacchi contro Emkay con la voce. Di' una mossa come da e a - \"e2 a e4\" - o il pezzo e la casa: \"cavallo in f3\", \"arrocco corto\". Facile, normale o difficile, bianco o nero. Gioca sullo schermo o sulla tua scacchiera - muovi i pezzi di Emkay come dice. Di' \"gioca a scacchi\".",
+  "examples": [
+   "gioca a scacchi",
+   "e2 a e4",
+   "cavallo in f3",
+   "arrocco corto",
+   "qual era la tua mossa",
+   "dammi un suggerimento",
+   "annulla",
+   "gioca a scacchi con il nero",
+   "mostra le regole"
+  ]
+ },
+ "cp": {
+  "title": "Scacchi",
+  "game": "La partita",
+  "none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+  "playing": "La partita è in corso.",
+  "play": "Gioca sul dispositivo",
+  "started": "Parte sul dispositivo.",
+  "reset": "Ricomincia",
+  "was_reset": "La partita salvata è stata eliminata.",
+  "confirm_reset": "Eliminare la partita salvata?",
+  "stop": "Ferma la partita",
+  "settings": "Impostazioni",
+  "pictures": "Mostra immagini",
+  "layout": "Orientamento dello schermo",
+  "layout_auto": "Come sta lo schermo",
+  "layout_portrait": "Verticale",
+  "layout_landscape": "Orizzontale",
+  "pieces": "Pezzi (tu – Emkay)",
+  "colour": "Giochi con"
+ },
+ "cp_colour": {
+  "label": "Giochi con",
+  "white": "Il bianco",
+  "black": "Il nero"
+ }
+}

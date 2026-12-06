@@ -1,0 +1,253 @@
+{
+ "lang": "nb",
+ "title": "Sjakk",
+ "names": [
+  "sjakk",
+  "et parti sjakk",
+  "sjakkspillet"
+ ],
+ "levels": {
+  "easy": [
+   "lett",
+   "enkel",
+   "for barn"
+  ],
+  "hard": [
+   "vanskelig",
+   "vrien"
+  ]
+ },
+ "colours": {
+  "white": [
+   "som hvit",
+   "med hvit",
+   "hvit"
+  ],
+  "black": [
+   "som svart",
+   "med svart",
+   "svart"
+  ]
+ },
+ "help": [
+  "hjelp",
+  "hvordan spiller man",
+  "hva skal jeg si",
+  "hva skal jeg gjøre"
+ ],
+ "status_q": [
+  "hvor mange brikker",
+  "stillingen",
+  "hvordan går det",
+  "status"
+ ],
+ "repeat": [
+  "gjenta",
+  "si det igjen",
+  "hva gjorde du",
+  "hva var trekket ditt",
+  "trekket ditt"
+ ],
+ "hint": [
+  "et tips",
+  "gi meg et tips",
+  "hjelp meg",
+  "hva skal jeg flytte",
+  "foreslå et trekk",
+  "tips"
+ ],
+ "undo": [
+  "angre",
+  "ta tilbake",
+  "ta trekket tilbake",
+  "gå tilbake"
+ ],
+ "resign": [
+  "jeg gir opp",
+  "gi opp"
+ ],
+ "quit": [
+  "slutt å spille",
+  "avslutt spillet",
+  "jeg vil slutte",
+  "pause spillet",
+  "stopp spillet"
+ ],
+ "restart": [
+  "begynn på nytt",
+  "fra begynnelsen",
+  "nytt spill"
+ ],
+ "rules_q": [
+  "vis reglene",
+  "hva er reglene",
+  "reglene",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Du spiller hvit og begynner - eller svart, hvis du ber om det. Si et trekk som fra og til - e2 til e4 - eller brikken og hvor den skal: springer til f3.",
+  "Hver brikke går på sin måte: kongen ett felt i alle retninger, dronningen så langt hun vil i alle linjer, tårnet rett fram, løperen på skrå, springeren i en L, bonden ett felt fram (to fra sitt første felt), og den slår på skrå.",
+  "Rokade: si kort rokade eller lang rokade. Kongen går to felt mot tårnet, og tårnet hopper over den - ikke i sjakk, og ikke gjennom et angrepet felt.",
+  "En passant: en bonde som går to felt, kan slås som om den bare gikk ett. En bonde på siste rad blir en dronning - eller si hvilken brikke.",
+  "Sjakk betyr at kongen er angrepet: den må reddes med en gang. Sjakkmatt vinner. Patt, samme stilling tre ganger, femti trekk uten slag eller bondetrekk, eller for få brikker til å sette matt: remis.",
+  "På et ekte brett: flytt Emkays brikker slik den sier. Si angre for å ta tilbake et trekk, eller be om et tips."
+ ],
+ "castle": [
+  "rokade",
+  "rokere"
+ ],
+ "castle_short": [
+  "kort rokade",
+  "rokere kort",
+  "rokade kort"
+ ],
+ "castle_long": [
+  "lang rokade",
+  "rokere langt",
+  "rokade lang"
+ ],
+ "pieces": {
+  "k": [
+   "kongen",
+   "konge"
+  ],
+  "q": [
+   "dronningen",
+   "dronning",
+   "damen",
+   "dame"
+  ],
+  "r": [
+   "tårnet",
+   "tårn"
+  ],
+  "b": [
+   "løperen",
+   "løper"
+  ],
+  "n": [
+   "springeren",
+   "springer",
+   "hesten",
+   "hest"
+  ],
+  "p": [
+   "bonden",
+   "bonde"
+  ]
+ },
+ "piece_name": {
+  "k": "kongen",
+  "q": "dronningen",
+  "r": "tårnet",
+  "b": "løperen",
+  "n": "springeren",
+  "p": "bonden"
+ },
+ "promo_name": {
+  "q": "en dronning",
+  "r": "et tårn",
+  "b": "en løper",
+  "n": "en springer"
+ },
+ "castle_side": {
+  "short": "kort",
+  "long": "langt"
+ },
+ "spoken": [],
+ "say": {
+  "intro": "Velkommen til Sjakk!",
+  "welcome_back": "Velkommen tilbake til Sjakk.",
+  "bye": "Spillet er lagret. Si spill sjakk for å fortsette.",
+  "list": "{items} og {last}",
+  "none": "ingen",
+  "intro_white": "Du spiller hvit og begynner; jeg spiller svart. Si et trekk som fra og til - e2 til e4 - eller brikken og hvor den skal: springer til f3. Spiller du på et ekte brett? Flytt da brikkene mine slik jeg sier.",
+  "intro_black": "Du spiller svart; jeg spiller hvit og begynner. Si et trekk som fra og til - e7 til e5 - eller brikken og hvor den skal: springer til f6. Spiller du på et ekte brett? Flytt da brikkene mine slik jeg sier.",
+  "your_turn": "Ditt trekk.",
+  "your_turn_check": "Ditt trekk - du står i sjakk.",
+  "you_move": "Du flytter {piece} fra {frm} til {to}.",
+  "you_move_take": "Du flytter {piece} fra {frm} til {to} og slår {taken}.",
+  "i_move": "Jeg flytter {piece} fra {frm} til {to}.",
+  "i_move_take": "Jeg flytter {piece} fra {frm} til {to} og slår {taken}.",
+  "you_castle": "Du rokerer {side}.",
+  "i_castle": "Jeg rokerer {side}: kongen fra {kfrm} til {kto}, og tårnet fra {rfrm} til {rto}.",
+  "en_passant": "En passant - fjern bonden på {sq}.",
+  "promoted": "Bonden blir {piece}.",
+  "check": "Sjakk!",
+  "mate_you_win": "Sjakkmatt - du vinner! Godt spilt! Si nytt spill for et til.",
+  "mate_i_win": "Sjakkmatt - jeg vinner. Godt spill! Si nytt spill for et til.",
+  "stalemate": "Patt - det er remis.",
+  "draw_fifty": "Femti trekk uten slag eller bondetrekk - det er remis.",
+  "draw_repeat": "Samme stilling for tredje gang - det er remis.",
+  "draw_material": "Ingen av oss kan sette matt lenger - det er remis.",
+  "resigned": "Du gir opp - jeg vinner. Godt spill! Si nytt spill for et til.",
+  "status": "Du har {you} brikker, jeg har {me}.",
+  "say_move": "Si et trekk som fra og til, for eksempel e2 til e4, eller brikken og feltet: springer til f3.",
+  "no_piece": "Det står ingen brikke av dine på {sq}.",
+  "illegal": "{piece} på {frm} kan ikke gå til {to}.",
+  "illegal_check": "Ikke det - da står kongen din i sjakk.",
+  "which": "Hvilken: {options}?",
+  "from_sq": "{piece} fra {sq}",
+  "where_to": "{piece} på {frm} kan gå til {squares}. Hvor?",
+  "cannot_go": "{piece} på {frm} kan ikke flytte.",
+  "none_to": "Ingen av brikkene dine kan gå til {to}.",
+  "piece_cannot": "{piece} kan ikke gå til {to}.",
+  "which_castle": "Kort eller lang rokade?",
+  "cannot_castle": "Du kan ikke rokere nå.",
+  "hint_move": "Prøv {piece} fra {frm} til {to}.",
+  "undone": "Jeg tok tilbake det siste trekket ditt og mitt.",
+  "nothing_to_undo": "Det er ikke noe å ta tilbake.",
+  "help": "Si et trekk som fra og til - e2 til e4 - eller brikken og feltet: springer til f3, kort rokade. Si angre for å ta tilbake et trekk, be om et tips, spør hva trekket mitt var eller hvor mange brikker vi har, eller si jeg gir opp.",
+  "list_or": "{items} eller {last}"
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Ditt trekk",
+  "check": "Sjakk!",
+  "won": "Du vant!",
+  "lost": "Emkay vant",
+  "draw": "Remis"
+ },
+ "store": {
+  "name": "Sjakk",
+  "description": "Sjakk mot Emkay med stemmen. Si et trekk som fra og til - \"e2 til e4\" - eller brikken og feltet: \"springer til f3\", \"kort rokade\". Lett, normal eller vanskelig, hvit eller svart. Spill på skjermen eller på ditt eget brett - flytt Emkays brikker slik den sier. Si \"spill sjakk\".",
+  "examples": [
+   "spill sjakk",
+   "e2 til e4",
+   "springer til f3",
+   "kort rokade",
+   "hva var trekket ditt",
+   "gi meg et tips",
+   "angre",
+   "spill sjakk som svart",
+   "vis reglene"
+  ]
+ },
+ "cp": {
+  "title": "Sjakk",
+  "game": "Spillet",
+  "none": "Ingen lagret spill – si spill for å starte et.",
+  "playing": "Spillet er i gang nå.",
+  "play": "Spill på enheten",
+  "started": "Det starter på enheten.",
+  "reset": "Begynn på nytt",
+  "was_reset": "Det lagrede spillet er borte.",
+  "confirm_reset": "Kaste det lagrede spillet?",
+  "stop": "Stopp spillet",
+  "settings": "Innstillinger",
+  "pictures": "Vis bilder",
+  "layout": "Skjermretning",
+  "layout_auto": "Slik skjermen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "pieces": "Brikker (du – Emkay)",
+  "colour": "Du spiller"
+ },
+ "cp_colour": {
+  "label": "Du spiller",
+  "white": "Hvit",
+  "black": "Svart"
+ }
+}

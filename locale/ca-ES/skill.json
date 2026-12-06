@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-chess.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-chess",
+  "package_name": "ovos-skill-chess",
+  "pip_spec": "ovos-skill-chess",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Escacs",
+  "description": "Escacs contra l'Emkay amb la veu. Digues una jugada com de i a - \"e2 a e4\" - o la peça i la casella: \"cavall a f3\", \"enroc curt\". Fàcil, normal o difícil, blanques o negres. Juga a la pantalla o al teu tauler - mou les peces de l'Emkay com digui. Digues \"juga a escacs\".",
+  "examples": [
+    "juga a escacs",
+    "e2 a e4",
+    "cavall a f3",
+    "enroc curt",
+    "quina ha estat la teva jugada",
+    "dona'm una pista",
+    "desfés",
+    "juga a escacs amb negres",
+    "mostra les regles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png"
+}
