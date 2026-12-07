@@ -21,5 +21,7 @@
  "chess.rules": "Regels • Jij speelt wit en begint - of zwart, als je dat vraagt. Zeg een zet als van en naar - e2 naar e4 - of het stuk en waarheen: paard naar f3. • Elk stuk gaat op zijn manier: de koning één veld in elke richting, de dame zo ver ze wil in elke lijn, de toren recht, de loper schuin, het paard in een L, de pion één veld vooruit (twee vanaf zijn eerste veld), en hij slaat schuin. • Rokade: zeg korte rokade of lange rokade. De koning gaat twee velden naar de toren, en de toren springt over hem heen - niet als je schaak staat, en niet over een aangevallen veld. • En passant: een pion die twee velden gaat, kan geslagen worden alsof hij er één ging. Een pion op de laatste rij wordt een dame - of zeg welk stuk. • Schaak betekent dat de koning wordt aangevallen: hij moet meteen gered worden. Schaakmat wint. Pat, drie keer dezelfde stelling, vijftig zetten zonder slaan of pionzet, of te weinig stukken om mat te zetten: remise. • Op een echt bord: zet de stukken van Emkay zoals hij zegt. Zeg terug om een zet terug te nemen, of vraag om een tip.",
  "chess.colour_label": "Je speelt",
  "chess.colour_white": "Wit",
- "chess.colour_black": "Zwart"
+ "chess.colour_black": "Zwart",
+ "chess.answer_seconds": "Bedenktijd (seconden)",
+ "chess.answer_seconds.hint": "Hoe lang er stil op een antwoord wordt gewacht – luisterend zonder activeringswoord – voor een vriendelijke herinnering."
 }

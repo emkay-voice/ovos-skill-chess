@@ -21,5 +21,7 @@
  "chess.rules": "Reglas • Tú juegas con blancas y empiezas - o con negras, si lo pides. Di una jugada como de y a - e2 a e4 - o la pieza y adónde va: caballo a f3. • Cada pieza mueve a su manera: el rey una casilla en cualquier dirección, la dama tan lejos como quiera en cualquier línea, la torre en recto, el alfil en diagonal, el caballo en L, el peón una casilla adelante (dos desde su casilla inicial), y come en diagonal. • Enroque: di enroque corto o enroque largo. El rey va dos casillas hacia la torre, y la torre salta por encima - no estando en jaque, ni pasando por una casilla atacada. • Al paso: un peón que avanza dos casillas puede ser comido como si hubiera avanzado una. Un peón en la última fila se convierte en dama - o di qué pieza. • Jaque significa que el rey está atacado: hay que salvarlo enseguida. El jaque mate gana. Ahogado, tres veces la misma posición, cincuenta jugadas sin comer ni mover un peón, o muy pocas piezas para dar mate: tablas. • En un tablero de verdad: mueve las piezas de Emkay como diga. Di deshacer para retirar una jugada, o pide una pista.",
  "chess.colour_label": "Juegas con",
  "chess.colour_white": "Blancas",
- "chess.colour_black": "Negras"
+ "chess.colour_black": "Negras",
+ "chess.answer_seconds": "Tiempo para pensar (segundos)",
+ "chess.answer_seconds.hint": "Cuánto tiempo espera en silencio una respuesta – escuchando sin palabra de activación – antes de un recordatorio amable."
 }
