@@ -21,5 +21,7 @@
  "chess.rules": "Rules • You play white and begin, or black if you ask for it. Say a move as from and to - e2 to e4 - or the piece and where it goes: knight to f3. • Each piece moves its own way: the king one square any way, the queen as far as she likes in any line, the rook straight, the bishop on the diagonal, the knight in an L, the pawn one square forward (two from its first square) and it takes on the diagonal. • Castling: say castle short or castle long. The king moves two squares toward the rook, and the rook jumps over it - not while in check, nor through an attacked square. • En passant: a pawn that moves two squares can be taken as if it had moved one. A pawn on the last row becomes a queen - or say which piece. • Check means the king is attacked: it must be saved at once. Checkmate wins. Stalemate, three times the same position, fifty moves without a capture or pawn move, or too few pieces to mate: a draw. • On a real board: move Emkay's pieces as it says. Say undo to take back a move, or ask for a hint.",
  "chess.colour_label": "You play",
  "chess.colour_white": "White",
- "chess.colour_black": "Black"
+ "chess.colour_black": "Black",
+ "chess.answer_seconds": "Time to think (seconds)",
+ "chess.answer_seconds.hint": "How long it waits quietly for an answer – listening without the wake word – before a kind reminder."
 }

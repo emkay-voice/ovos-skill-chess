@@ -21,5 +21,7 @@
  "chess.rules": "Regras • Ti xogas coas brancas e comezas - ou coas negras, se o pides. Di unha xogada como de e a - e2 a e4 - ou a peza e onde vai: cabalo a f3. • Cada peza móvese ao seu xeito: o rei unha casa en calquera dirección, a raíña tan lonxe como queira en calquera liña, a torre en recto, o alfil en diagonal, o cabalo en L, o peón unha casa adiante (dúas desde a casa inicial), e come en diagonal. • Enroque: di enroque curto ou enroque longo. O rei vai dúas casas cara á torre, e a torre salta por riba - non estando en xaque, nin pasando por unha casa atacada. • Ao paso: un peón que avanza dúas casas pode ser comido coma se avanzase unha. Un peón na última fila convértese en raíña - ou di que peza. • Xaque quere dicir que o rei está atacado: hai que salvalo de contado. O xaque mate gaña. Afogado, tres veces a mesma posición, cincuenta xogadas sen comer nin mover un peón, ou poucas pezas de máis para dar mate: táboas. • Nun taboleiro de verdade: move as pezas de Emkay como diga. Di desfacer para retirar unha xogada, ou pide unha pista.",
  "chess.colour_label": "Xogas con",
  "chess.colour_white": "Brancas",
- "chess.colour_black": "Negras"
+ "chess.colour_black": "Negras",
+ "chess.answer_seconds": "Tempo para pensar (segundos)",
+ "chess.answer_seconds.hint": "Canto tempo agarda en silencio unha resposta – escoitando sen palabra de activación – antes dun recordatorio amable."
 }

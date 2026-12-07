@@ -21,5 +21,7 @@
  "chess.rules": "Regler • Du spiller hvit og begynner - eller svart, hvis du ber om det. Si et trekk som fra og til - e2 til e4 - eller brikken og hvor den skal: springer til f3. • Hver brikke går på sin måte: kongen ett felt i alle retninger, dronningen så langt hun vil i alle linjer, tårnet rett fram, løperen på skrå, springeren i en L, bonden ett felt fram (to fra sitt første felt), og den slår på skrå. • Rokade: si kort rokade eller lang rokade. Kongen går to felt mot tårnet, og tårnet hopper over den - ikke i sjakk, og ikke gjennom et angrepet felt. • En passant: en bonde som går to felt, kan slås som om den bare gikk ett. En bonde på siste rad blir en dronning - eller si hvilken brikke. • Sjakk betyr at kongen er angrepet: den må reddes med en gang. Sjakkmatt vinner. Patt, samme stilling tre ganger, femti trekk uten slag eller bondetrekk, eller for få brikker til å sette matt: remis. • På et ekte brett: flytt Emkays brikker slik den sier. Si angre for å ta tilbake et trekk, eller be om et tips.",
  "chess.colour_label": "Du spiller",
  "chess.colour_white": "Hvit",
- "chess.colour_black": "Svart"
+ "chess.colour_black": "Svart",
+ "chess.answer_seconds": "Betenkningstid (sekunder)",
+ "chess.answer_seconds.hint": "Hvor lenge det ventes stille på et svar – og lyttes uten vekkeord – før en vennlig påminnelse."
 }

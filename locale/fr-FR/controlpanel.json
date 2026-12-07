@@ -21,5 +21,7 @@
  "chess.rules": "Règles • Tu joues les blancs et tu commences - ou les noirs, si tu le demandes. Dis un coup comme de et à - e2 en e4 - ou la pièce et où elle va : cavalier en f3. • Chaque pièce bouge à sa façon : le roi d'une case dans tous les sens, la dame aussi loin qu'elle veut dans toutes les lignes, la tour tout droit, le fou en diagonale, le cavalier en L, le pion d'une case en avant (deux depuis sa case de départ), et il prend en diagonale. • Roque : dis petit roque ou grand roque. Le roi va de deux cases vers la tour, et la tour saute par-dessus - pas en échec, ni à travers une case attaquée. • En passant : un pion qui avance de deux cases peut être pris comme s'il n'avait avancé que d'une. Un pion sur la dernière rangée devient une dame - ou dis quelle pièce. • Échec veut dire que le roi est attaqué : il faut le sauver tout de suite. Échec et mat gagne. Pat, trois fois la même position, cinquante coups sans prise ni coup de pion, ou trop peu de pièces pour mater : nulle. • Sur un vrai échiquier : déplace les pièces d'Emkay comme il le dit. Dis annule pour reprendre un coup, ou demande un indice.",
  "chess.colour_label": "Tu joues",
  "chess.colour_white": "Les blancs",
- "chess.colour_black": "Les noirs"
+ "chess.colour_black": "Les noirs",
+ "chess.answer_seconds": "Temps de réflexion (secondes)",
+ "chess.answer_seconds.hint": "Combien de temps il attend une réponse en silence – en écoutant sans mot d'activation – avant un gentil rappel."
 }
