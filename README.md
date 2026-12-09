@@ -1,11 +1,11 @@
-# <img src='icon.png' card_color='#3B1F4A' width='50' height='50' style='vertical-align:bottom'/> Chess
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/icon.png' card_color='#3B1F4A' width='50' height='50' style='vertical-align:bottom'/> Chess
 
 **Chess against Emkay, by voice.** Say a move as from and to – *"e2 to e4"* – or the piece and the
 square: *"knight to f3"*, *"castle short"*. Emkay says its own moves the same way, so you can play
 on the screen – or on your own board, and move Emkay's pieces as it says. Easy, normal or hard,
 white or black. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Chess on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Chess on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/screenshot.png' alt='Chess on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-chess/main/screenshot-portrait.png' alt='Chess on a standing screen' height='300'/>
 
 ## Examples
 
